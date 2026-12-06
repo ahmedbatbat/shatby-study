@@ -1,0 +1,38 @@
+name: catalog
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Rebuild the index from Drive
+        run: node scripts/drive-index.mjs --source folderview --root 13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK
+
+      - name: Version the catalog
+        run: node scripts/publish-catalog.mjs
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- www; then echo "no change"; exit 0; fi
+          git config user.name shatby-bot
+          git config user.email bot@users.noreply.github.com
+          git add www/materials.json www/data
+          git commit -m "catalog $(date -u +%FT%TZ)"
+          git push
