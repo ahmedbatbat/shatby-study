@@ -5,7 +5,6 @@ on:
 
 permissions:
   contents: write
-  workflows: write
 
 jobs:
   unpack:
@@ -16,9 +15,9 @@ jobs:
         run: |
           curl -sSL -o /tmp/repo.zip "https://github.com/ahmedbatbat/shatby-study/releases/download/v0.4.3/catalog-repo.zip"
           unzip -o /tmp/repo.zip -d .
-          rm -f .github/workflows/bootstrap.yml
+          rm -rf .github
           git config user.name shatby-bot
           git config user.email bot@users.noreply.github.com
           git add -A
-          git commit -m "Add catalog workflow and scripts"
+          git commit -m "Add catalog scripts and data"
           git push
