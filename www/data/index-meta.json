@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "rawPerCourse": {
+    "chemistry": 42,
+    "economics": 16,
+    "homeeconomics": 17,
+    "math": 1,
+    "botany": 75,
+    "zoology": 68,
+    "rural": 15
+  },
+  "generatedAt": "2026-12-06T21:13:57.064Z",
+  "source": "folderview",
+  "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
+  "materialCount": 199,
+  "perCourse": {
+    "chemistry": {
+      "lectures": 13,
+      "practical": 8
+    },
+    "economics": {
+      "lectures": 8,
+      "practical": 0
+    },
+    "homeeconomics": {
+      "lectures": 6,
+      "practical": 0
+    },
+    "math": {
+      "lectures": 1,
+      "practical": 0
+    },
+    "botany": {
+      "lectures": 16,
+      "practical": 39
+    },
+    "zoology": {
+      "lectures": 13,
+      "practical": 22
+    },
+    "rural": {
+      "lectures": 1,
+      "practical": 1
+    }
+  },
+  "added": [],
+  "removed": [],
+  "guessedComponents": [
+    {
+      "id": "1Io61XhxysHFnxnemFaezcbyNEPG9GNNA",
+      "name": "مجال الامومة والطفولة 2026.pdf",
+      "component": "lectures"
+    }
+  ],
+  "suppressedDuplicates": [
+    {
+      "id": "10_TXypZHvXk1YmiQJfAuuD74kkNKW6Pg",
+      "name": "الانسجة 1+2(بوسترات).pdf",
+      "kept": "1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV"
+    },
+    {
+      "id": "1oSOGi959T6daq-dtPQ-YkCjsW1Oe5SdC",
+      "name": "السكشن الثالث(بوسترات) .pdf",
+      "kept": "1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq"
+    },
+    {
+      "id": "1WMKsJkK9gFg6Jv-0DqQObRjZl4ZVeTYN",
+      "name": "عملى ك 17101 - درس 1 - مقدمة.docx",
+      "kept": "15nLdqfgcXB3X5w983geBb6YgUDbUKNjo"
+    },
+    {
+      "id": "10QVjI0BVBHUoD7F2cccIWdOCTn5FnASS",
+      "name": "عملى ك 17101 - درس 2 - التحليل المبدئى.docx",
+      "kept": "1V5sPWD_zYA6T_BDmeaeJ3TAXc-4P1gmK"
+    },
+    {
+      "id": "1wOTda_rqdQbw5B0GArFvjLCmNAXdoLRi",
+      "name": "عملى ك 17101 - درس 3 - شقوق حامضية مجموعة أولى.doc",
+      "kept": "1uugCrMURsFzqHBUoARrgy_uDX4Qp6WdK"
+    },
+    {
+      "id": "1gTEnI-5yNqCd4-B985OFRjV3LrK22MEj",
+      "name": "عملى ك 17101 - درس 4 - شقوق حامضية ثانية وثالثة.doc",
+      "kept": "1ocoMsKH8s2KaM7SxZ4lm040yLHybfir0"
+    },
+    {
+      "id": "1UHQPdX56PwXvbZvI29zgpESDIXIaxAjl",
+      "name": "عملى ك 17101 - درس 5 - شقوق قاعدية مجموعة أولى.doc",
+      "kept": "1wT06_cm6HF_r_nxh8AgyyE01AskwIZWa"
+    },
+    {
+      "id": "1eco_dyZiwUng5rTHTybhb7EnlYiM6AkB",
+      "name": "عملى ك 17101 - درس 6 شقوق قاعدية مجموعة 2.doc",
+      "kept": "1_-mZddunubbxslkLGv5ZNUqZ-_KbJ_e5"
+    },
+    {
+      "id": "1WV48_frxoEcvp5VnZ8LzJCvsUMhsXE_n",
+      "name": "عملى ك 17101 - درس 7 شقوق قاعدية مجموعة 3.doc",
+      "kept": "1nwZ7_zq2ayjQxBlvxLEt2XmeCBBBZwLv"
+    },
+    {
+      "id": "1YW9QFcMzDEgTnzDmBeRcZAb6VLS0jLx0",
+      "name": "عملى ك 17101 - درس 8 شقوق قاعديةمجموعة 4.doc",
+      "kept": "1buZk--JrWl8XtJ-XEPSoSVtE_Focv5Xq"
+    },
+    {
+      "id": "1gWW7YDQJzZFSpM-OyO84gdkxLYZPsUSC",
+      "name": "التركيب الذرى - المحاضرة الأولى أ.د. أحمد فرحات 2026-2027.pptx",
+      "kept": "1VRXEkfF2WAlg2xcKlv65_FP7XqsAgYxk"
+    },
+    {
+      "id": "1aJoXDs9bl9YNBtEqhKNiJqfoPRmSMk2P",
+      "name": "التركيب الذرى - المحاضرة الثالثة - أ.د. أحمد فرحات 2026 - 2027.pptx",
+      "kept": "1kJAZkFFTU-bc4zXsFu7bseqOxqGvM7sD"
+    },
+    {
+      "id": "1DttWfYqQk9qJmJMQIbRbSeZGnPe3TLEu",
+      "name": "التركيب الذرى - المحاضرة الثانية - أ.د. أحمد فرحات 2027 - 2026.ppt",
+      "kept": "1muM0LBwWOPRqFkUJg55rqhfzXAReh6p0"
+    },
+    {
+      "id": "1ps5C1Tim4l-Wsgo1jQYiBVfNkCMv1FU7",
+      "name": "التركيب الذرى - المحاضرة الرابعة - أ.د. أحمد فرحات 2025-2026.ppt",
+      "kept": "1i6wopiddWWUJxRq56csoErpw65G9qlBd"
+    },
+    {
+      "id": "1Umn93oCWnZqK__qyJ9NO3RU1m6_FQLge",
+      "name": "تطبيق المحاضرة الاولى.docx",
+      "kept": "1eVFvxCtwiDMybaLn87GVOdkjWvKmAWr1"
+    },
+    {
+      "id": "19xQ6MGquxXSjzmgSvC04UhhOZ4pJp1rB",
+      "name": "تطبيقات المحاضرة الثانية.docx",
+      "kept": "1g9Il4scFWeFxSYVSWSDtj7iCY_b-5BLo"
+    },
+    {
+      "id": "1USlZtGd6o-E6Iglg-mS01hw61nwlNf6a",
+      "name": "مباديء علم الاقتصاد العام.pdf",
+      "kept": "19NvF0wpZyzuA9oCMbPQA9EkrFXcnSkj9"
+    },
+    {
+      "id": "1mPnBQ1PCHYSG6W6KNzP5RXEwuWuKmdMd",
+      "name": "نظرية الطلب.pdf",
+      "kept": "1E0jSsNP9gWyVgN2_uacatZ2xZi24MbDF"
+    },
+    {
+      "id": "1ivowhUsKG47zfKpMHgstdfsDbo4ZXA1d",
+      "name": "نظرية العرض.pdf",
+      "kept": "16_JLyTHPxm4ND6h6WXP9WisgcjUmGFRq"
+    },
+    {
+      "id": "1vDJHuwmb6qwWOyBTXESdGg2qH9UzHBFl",
+      "name": "الإسكان والبيئة2026-2027.pdf",
+      "kept": "1q28kUM35010qvPAUg-ongSs_88Ewuq8J"
+    },
+    {
+      "id": "1dep5p2aY1UFhbeF1jYmNohNVGjs8_0it",
+      "name": "غذاء وتغذية الانسان د. نجلاء عبد الفتاح.pdf",
+      "kept": "1RQlRvXOMwDLu6toWsouxc557jYtbnLi1"
+    },
+    {
+      "id": "1QbzSafHSO0enZgFPjR7whglnxhGs6ZNR",
+      "name": "مباديء - مقدمة.pdf",
+      "kept": "1xP8fGtY_Oz8CY_XnWNZvN_1VJVEKfJBO"
+    },
+    {
+      "id": "14nOKJD9Vlib3393zOdFJeqLFfrJOz_WD",
+      "name": "مباديءالملابس والنسيج أ.د.سونيا.pdf",
+      "kept": "1soL09hmJcT34IF3H0sIWuw1LkpI2UJQl"
+    },
+    {
+      "id": "1V4RlFLzlYhj14MIki4Cldnha8hgB9T4W",
+      "name": "Guidlines.pdf",
+      "kept": "14tc6ZhEw3tRLjq9nyJG37FLwvj9PKypn"
+    },
+    {
+      "id": "1ssq5vxmWlygLC2cUsCtgC2e9Giq1KUhP",
+      "name": "Leaves notes.pdf",
+      "kept": "1uvDkhfuD8urAKJ-tHQa9U4jjQwLnqYYG"
+    },
+    {
+      "id": "1BJEtCcQXUhgar0DVl-T35jC95b1c9rLK",
+      "name": "إنبات حبة الذرة.pdf",
+      "kept": "1skJlYVwWsdR8-tEQ7kPbmF-Ikh8hO03V"
+    },
+    {
+      "id": "1u3OYYx8gSdTh5UiOEyCyxP9BTfeZLeTm",
+      "name": "المجموع الجذري.pdf",
+      "kept": "1uWUERtpsS-DkQavA5hpjivmyuYJQcHP_"
+    },
+    {
+      "id": "1UgOZB1rH_a-2xm7Hb0PSLQ7iNAisyuVb",
+      "name": "تعاقد مع الطالب.pdf",
+      "kept": "14sXEvvTvQk-f7RXDvjutjs03vw8cHvpI"
+    },
+    {
+      "id": "1YvukTB3GWNIAHYoOiVh6UHP6U0y8RBLQ",
+      "name": "السكشن الثالث .pdf",
+      "kept": "1h-hmgt7UJs_3B21J3Awx9B2KWLgFbBl6"
+    },
+    {
+      "id": "1f25eCA-2d7n5Qzs9CYmXX_zu7PH2hjyx",
+      "name": "السكشن الثاني.pdf",
+      "kept": "1XL8MJu5dvQseYsqmCF3rGfMll1yzeaI1"
+    },
+    {
+      "id": "1d6EROfVp_7EjlWAVwXylkQEox1hfnfM0",
+      "name": "المحاضرة الثالثة 2027-2026.pdf",
+      "kept": "1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK"
+    },
+    {
+      "id": "1pvAYcdqLMp97LnUIgMgPHcoi_-EnRvbs",
+      "name": "المحاضرة الرابعة 2027-2026.pdf",
+      "kept": "1NmBDhoLv4NcuR0gjGX0PJuXCCZagrwKz"
+    },
+    {
+      "id": "1pSVXaghLJACKQTudw1UbSdbWnpF5eoDW",
+      "name": "نماذج وبوسترات مادة حيوان .pdf",
+      "kept": "1mgXGJmAzCKEc6eFxcwlVVagPkpRah5hM"
+    },
+    {
+      "id": "1mDXtObSYsA78jT4ZwyVxpZjCSAiZlMgQ",
+      "name": "1-8-2026تطبيقات.pdf",
+      "kept": "1btxB6lZJ-xYVIMzwbBl3LXDcXdfNFfZk"
+    },
+    {
+      "id": "1Krm9swU9W6gFSA64yIqmz-IzAQI7UIlM",
+      "name": "كتاب نظري عربي.pdf",
+      "kept": "1xP66FuEBq53f0MusHhVSNM70W7aiYlMV"
+    }
+  ],
+  "skipped": []
+}
