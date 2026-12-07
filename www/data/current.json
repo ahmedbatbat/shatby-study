@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "publishedAt": "2026-12-06T21:10:38.724Z",
+  "version": 5,
+  "publishedAt": "2026-12-07T17:56:36.148Z",
   "sourceObservedAt": "2026-12-07",
   "courses": [
     {
@@ -4362,7 +4362,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "8:10 am"
+      "modified": "Dec 6"
     },
     {
       "id": "1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV",
