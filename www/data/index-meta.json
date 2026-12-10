@@ -2,28 +2,28 @@
   "schemaVersion": 1,
   "rawPerCourse": {
     "chemistry": 42,
-    "economics": 16,
-    "homeeconomics": 17,
+    "economics": 17,
+    "homeeconomics": 20,
     "math": 1,
     "botany": 75,
-    "zoology": 68,
+    "zoology": 70,
     "rural": 15
   },
-  "generatedAt": "2026-12-09T19:45:28.792Z",
+  "generatedAt": "2026-12-10T12:08:59.437Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 199,
+  "materialCount": 205,
   "perCourse": {
     "chemistry": {
       "lectures": 13,
       "practical": 8
     },
     "economics": {
-      "lectures": 8,
+      "lectures": 9,
       "practical": 0
     },
     "homeeconomics": {
-      "lectures": 6,
+      "lectures": 9,
       "practical": 0
     },
     "math": {
@@ -36,14 +36,39 @@
     },
     "zoology": {
       "lectures": 13,
-      "practical": 22
+      "practical": 24
     },
     "rural": {
       "lectures": 1,
       "practical": 1
     }
   },
-  "added": [],
+  "added": [
+    {
+      "id": "1UtThL4zT1XGOMS0p8Nl4kasrxhs361zl",
+      "title": "مبادئ الإقتصاد الكلي.pdf"
+    },
+    {
+      "id": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi",
+      "title": "إدارة شئون الأسرة.pdf"
+    },
+    {
+      "id": "10j0qCXoZ5waLtpV6aLJM0zufRk0flOwp",
+      "title": "الإرشاد الإقتصادي المنزلي 1.pdf"
+    },
+    {
+      "id": "1Q_2ErJsIp59BMFEuYUyW4nH1VzS1sSih",
+      "title": "مجال الامومة والطفولة.pdf"
+    },
+    {
+      "id": "1tZZYnjbJC889KYHXG02XEN7Vuh2r9FaE",
+      "title": "مراجعة النماذج.pdf"
+    },
+    {
+      "id": "1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA",
+      "title": "مراجعة.pdf"
+    }
+  ],
   "removed": [],
   "guessedComponents": [
     {

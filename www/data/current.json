@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": 5,
-  "publishedAt": "2026-12-07T17:56:36.148Z",
-  "sourceObservedAt": "2026-12-09",
+  "version": 6,
+  "publishedAt": "2026-12-10T12:08:59.505Z",
+  "sourceObservedAt": "2026-12-10",
   "courses": [
     {
       "id": "chemistry",
@@ -3573,6 +3573,15 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1UtThL4zT1XGOMS0p8Nl4kasrxhs361zl",
+      "title": "مبادئ الإقتصاد الكلي.pdf",
+      "url": "https://drive.google.com/file/d/1UtThL4zT1XGOMS0p8Nl4kasrxhs361zl/view",
+      "course": "economics",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "3:39 am"
+    },
+    {
       "id": "19NvF0wpZyzuA9oCMbPQA9EkrFXcnSkj9",
       "title": "مباديء علم الاقتصاد العام.pdf",
       "url": "https://drive.google.com/file/d/19NvF0wpZyzuA9oCMbPQA9EkrFXcnSkj9/view",
@@ -3607,6 +3616,24 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Nov 28"
+    },
+    {
+      "id": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi",
+      "title": "إدارة شئون الأسرة.pdf",
+      "url": "https://drive.google.com/file/d/1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi/view",
+      "course": "homeeconomics",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "3:37 am"
+    },
+    {
+      "id": "10j0qCXoZ5waLtpV6aLJM0zufRk0flOwp",
+      "title": "الإرشاد الإقتصادي المنزلي 1.pdf",
+      "url": "https://drive.google.com/file/d/10j0qCXoZ5waLtpV6aLJM0zufRk0flOwp/view",
+      "course": "homeeconomics",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "3:35 am"
     },
     {
       "id": "1q28kUM35010qvPAUg-ongSs_88Ewuq8J",
@@ -3670,6 +3697,15 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Nov 16"
+    },
+    {
+      "id": "1Q_2ErJsIp59BMFEuYUyW4nH1VzS1sSih",
+      "title": "مجال الامومة والطفولة.pdf",
+      "url": "https://drive.google.com/file/d/1Q_2ErJsIp59BMFEuYUyW4nH1VzS1sSih/view",
+      "course": "homeeconomics",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "3:38 am"
     },
     {
       "id": "1fCHqrBrRGUM26TUMLN5pk6WFQX7m2Q74",
@@ -4383,6 +4419,24 @@
       "modified": "Nov 2"
     },
     {
+      "id": "1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI",
+      "title": "المحاضرة التاسعة2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 30"
+    },
+    {
+      "id": "1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK",
+      "title": "المحاضرة الثالثة 2027-2026.pdf",
+      "url": "https://drive.google.com/file/d/1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 2"
+    },
+    {
       "id": "1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed",
       "title": "السكشن الاول.pdf",
       "url": "https://drive.google.com/file/d/1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed/view",
@@ -4426,24 +4480,6 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Sep 27"
-    },
-    {
-      "id": "1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI",
-      "title": "المحاضرة التاسعة2026-2027.pdf",
-      "url": "https://drive.google.com/file/d/1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 30"
-    },
-    {
-      "id": "1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK",
-      "title": "المحاضرة الثالثة 2027-2026.pdf",
-      "url": "https://drive.google.com/file/d/1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 2"
     },
     {
       "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
@@ -4813,6 +4849,24 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Oct 7"
+    },
+    {
+      "id": "1tZZYnjbJC889KYHXG02XEN7Vuh2r9FaE",
+      "title": "مراجعة النماذج.pdf",
+      "url": "https://drive.google.com/file/d/1tZZYnjbJC889KYHXG02XEN7Vuh2r9FaE/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "3:34 am"
+    },
+    {
+      "id": "1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA",
+      "title": "مراجعة.pdf",
+      "url": "https://drive.google.com/file/d/1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "3:34 am"
     },
     {
       "id": "1ve3zu-KgZ28bh-stDdMGfPasAg_v58LA",
