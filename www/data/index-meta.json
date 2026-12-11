@@ -6,13 +6,13 @@
     "homeeconomics": 20,
     "math": 1,
     "botany": 75,
-    "zoology": 70,
+    "zoology": 72,
     "rural": 15
   },
-  "generatedAt": "2026-12-10T12:08:59.437Z",
+  "generatedAt": "2026-12-11T08:47:15.355Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 205,
+  "materialCount": 206,
   "perCourse": {
     "chemistry": {
       "lectures": 13,
@@ -36,7 +36,7 @@
     },
     "zoology": {
       "lectures": 13,
-      "practical": 24
+      "practical": 25
     },
     "rural": {
       "lectures": 1,
@@ -45,31 +45,20 @@
   },
   "added": [
     {
-      "id": "1UtThL4zT1XGOMS0p8Nl4kasrxhs361zl",
-      "title": "مبادئ الإقتصاد الكلي.pdf"
+      "id": "1pa-_XkaXQwthyWf6_Z96n4tVeCMLxHq_",
+      "title": "السكشن الخامس.pdf"
     },
     {
-      "id": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi",
-      "title": "إدارة شئون الأسرة.pdf"
-    },
-    {
-      "id": "10j0qCXoZ5waLtpV6aLJM0zufRk0flOwp",
-      "title": "الإرشاد الإقتصادي المنزلي 1.pdf"
-    },
-    {
-      "id": "1Q_2ErJsIp59BMFEuYUyW4nH1VzS1sSih",
-      "title": "مجال الامومة والطفولة.pdf"
-    },
-    {
-      "id": "1tZZYnjbJC889KYHXG02XEN7Vuh2r9FaE",
-      "title": "مراجعة النماذج.pdf"
-    },
-    {
-      "id": "1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA",
-      "title": "مراجعة.pdf"
+      "id": "1KcSpprnegsDuyTrzZo6x9qVsTEFeZHyY",
+      "title": "السكشن السادس.pdf"
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "id": "1bPwOU42_OqUD8KArFU0fUeLiLjLu1KCZ",
+      "title": "السكشن الخامس.pdf"
+    }
+  ],
   "guessedComponents": [
     {
       "id": "1Io61XhxysHFnxnemFaezcbyNEPG9GNNA",
@@ -87,6 +76,11 @@
       "id": "1oSOGi959T6daq-dtPQ-YkCjsW1Oe5SdC",
       "name": "السكشن الثالث(بوسترات) .pdf",
       "kept": "1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq"
+    },
+    {
+      "id": "1bPwOU42_OqUD8KArFU0fUeLiLjLu1KCZ",
+      "name": "السكشن الخامس.pdf",
+      "kept": "1pa-_XkaXQwthyWf6_Z96n4tVeCMLxHq_"
     },
     {
       "id": "1WMKsJkK9gFg6Jv-0DqQObRjZl4ZVeTYN",

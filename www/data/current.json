@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": 6,
-  "publishedAt": "2026-12-10T12:08:59.505Z",
-  "sourceObservedAt": "2026-12-10",
+  "version": 7,
+  "publishedAt": "2026-12-11T08:47:15.417Z",
+  "sourceObservedAt": "2026-12-11",
   "courses": [
     {
       "id": "chemistry",
@@ -3579,7 +3579,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "3:39 am"
+      "modified": "Dec 10"
     },
     {
       "id": "19NvF0wpZyzuA9oCMbPQA9EkrFXcnSkj9",
@@ -3624,7 +3624,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "3:37 am"
+      "modified": "Dec 10"
     },
     {
       "id": "10j0qCXoZ5waLtpV6aLJM0zufRk0flOwp",
@@ -3633,7 +3633,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "3:35 am"
+      "modified": "Dec 10"
     },
     {
       "id": "1q28kUM35010qvPAUg-ongSs_88Ewuq8J",
@@ -3705,7 +3705,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "3:38 am"
+      "modified": "Dec 10"
     },
     {
       "id": "1fCHqrBrRGUM26TUMLN5pk6WFQX7m2Q74",
@@ -4437,6 +4437,15 @@
       "modified": "Nov 2"
     },
     {
+      "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
+      "title": "المحاضرة الثامنة 2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 30"
+    },
+    {
       "id": "1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed",
       "title": "السكشن الاول.pdf",
       "url": "https://drive.google.com/file/d/1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed/view",
@@ -4480,15 +4489,6 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Sep 27"
-    },
-    {
-      "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
-      "title": "المحاضرة الثامنة 2026-2027.pdf",
-      "url": "https://drive.google.com/file/d/1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 30"
     },
     {
       "id": "1wbPJaABuGfTyjKoSZtTBCSuRSd12O4uC",
@@ -4617,13 +4617,13 @@
       "modified": "Nov 2"
     },
     {
-      "id": "1bPwOU42_OqUD8KArFU0fUeLiLjLu1KCZ",
+      "id": "1pa-_XkaXQwthyWf6_Z96n4tVeCMLxHq_",
       "title": "السكشن الخامس.pdf",
-      "url": "https://drive.google.com/file/d/1bPwOU42_OqUD8KArFU0fUeLiLjLu1KCZ/view",
+      "url": "https://drive.google.com/file/d/1pa-_XkaXQwthyWf6_Z96n4tVeCMLxHq_/view",
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "Dec 10"
     },
     {
       "id": "1e_1MbRWVRE3AW2dmEmDRdnaXcx26gy1o",
@@ -4642,6 +4642,15 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Nov 9"
+    },
+    {
+      "id": "1KcSpprnegsDuyTrzZo6x9qVsTEFeZHyY",
+      "title": "السكشن السادس.pdf",
+      "url": "https://drive.google.com/file/d/1KcSpprnegsDuyTrzZo6x9qVsTEFeZHyY/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "Dec 10"
     },
     {
       "id": "1DWVvhGzSWQPF_QTUlhsAHXWlLfriGzLy",
@@ -4857,7 +4866,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "3:34 am"
+      "modified": "Dec 10"
     },
     {
       "id": "1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA",
@@ -4866,7 +4875,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "3:34 am"
+      "modified": "Dec 10"
     },
     {
       "id": "1ve3zu-KgZ28bh-stDdMGfPasAg_v58LA",
