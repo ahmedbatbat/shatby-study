@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 8,
-  "publishedAt": "2026-12-12T04:51:11.602Z",
+  "version": 9,
+  "publishedAt": "2026-12-12T21:19:42.238Z",
   "sourceObservedAt": "2026-12-12",
   "courses": [
     {
@@ -3345,7 +3345,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "6:07 pm"
+      "modified": "Dec 11"
     },
     {
       "id": "180uy7LSSobEDZNuHUJ4zeTmXkoEjbIlE",
@@ -3354,7 +3354,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "6:03 pm"
+      "modified": "Dec 11"
     },
     {
       "id": "1pC-2cignmPlqrVLYKH9LshGhnnu1qyla",
@@ -3363,7 +3363,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "6:03 pm"
+      "modified": "Dec 11"
     },
     {
       "id": "1vFyWVomJwOgb6yR37qHSgRpgQ3VjfqPq",
@@ -3372,7 +3372,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "6:03 pm"
+      "modified": "Dec 11"
     },
     {
       "id": "1sqojejJVwJtXMc2ye7krnc1vv_2D-NNC",
