@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": 7,
-  "publishedAt": "2026-12-11T08:47:15.417Z",
-  "sourceObservedAt": "2026-12-11",
+  "version": 8,
+  "publishedAt": "2026-12-12T04:51:11.602Z",
+  "sourceObservedAt": "2026-12-12",
   "courses": [
     {
       "id": "chemistry",
@@ -3339,13 +3339,40 @@
       "modified": "Nov 30"
     },
     {
+      "id": "1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2",
+      "title": "سكاشن الكيمياء من 3 للآخر«11».pdf",
+      "url": "https://drive.google.com/file/d/1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "6:07 pm"
+    },
+    {
+      "id": "180uy7LSSobEDZNuHUJ4zeTmXkoEjbIlE",
+      "title": "سكاشن الكيمياء و الاسكيم(مميز).pdf",
+      "url": "https://drive.google.com/file/d/180uy7LSSobEDZNuHUJ4zeTmXkoEjbIlE/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "6:03 pm"
+    },
+    {
       "id": "1pC-2cignmPlqrVLYKH9LshGhnnu1qyla",
-      "title": "سكشن الكيمياء إلى الثالث(تفريغ).pdf",
+      "title": "سكشن الكيمياء إلى الثالث«11».pdf",
       "url": "https://drive.google.com/file/d/1pC-2cignmPlqrVLYKH9LshGhnnu1qyla/view",
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "6:03 pm"
+    },
+    {
+      "id": "1vFyWVomJwOgb6yR37qHSgRpgQ3VjfqPq",
+      "title": "سكيم الحامضية و القاعدية«11».pdf",
+      "url": "https://drive.google.com/file/d/1vFyWVomJwOgb6yR37qHSgRpgQ3VjfqPq/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "6:03 pm"
     },
     {
       "id": "1sqojejJVwJtXMc2ye7krnc1vv_2D-NNC",
@@ -3807,15 +3834,6 @@
       "modified": "Nov 7"
     },
     {
-      "id": "1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB",
-      "title": "المحاضرة الأولى نبات(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB/view",
-      "course": "botany",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "1MIdYCfWzH0zK-Y71G9_Ek8sjJ-JU0h4G",
       "title": "المحاضرة التاسعة نبات.pdf",
       "url": "https://drive.google.com/file/d/1MIdYCfWzH0zK-Y71G9_Ek8sjJ-JU0h4G/view",
@@ -3967,6 +3985,15 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Oct 2"
+    },
+    {
+      "id": "1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB",
+      "title": "المحاضرة الأولى نبات(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
     },
     {
       "id": "1vBno9KEvYMpcgALwue824KofQaL2MQWE",
@@ -4437,15 +4464,6 @@
       "modified": "Nov 2"
     },
     {
-      "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
-      "title": "المحاضرة الثامنة 2026-2027.pdf",
-      "url": "https://drive.google.com/file/d/1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 30"
-    },
-    {
       "id": "1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed",
       "title": "السكشن الاول.pdf",
       "url": "https://drive.google.com/file/d/1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed/view",
@@ -4489,6 +4507,15 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Sep 27"
+    },
+    {
+      "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
+      "title": "المحاضرة الثامنة 2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 30"
     },
     {
       "id": "1wbPJaABuGfTyjKoSZtTBCSuRSd12O4uC",

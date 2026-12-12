@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "rawPerCourse": {
-    "chemistry": 42,
+    "chemistry": 45,
     "economics": 17,
     "homeeconomics": 20,
     "math": 1,
@@ -9,10 +9,10 @@
     "zoology": 72,
     "rural": 15
   },
-  "generatedAt": "2026-12-11T08:47:15.355Z",
+  "generatedAt": "2026-12-12T04:51:11.540Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 206,
+  "materialCount": 209,
   "perCourse": {
     "chemistry": {
       "lectures": 13,
@@ -45,20 +45,19 @@
   },
   "added": [
     {
-      "id": "1pa-_XkaXQwthyWf6_Z96n4tVeCMLxHq_",
-      "title": "السكشن الخامس.pdf"
+      "id": "1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2",
+      "title": "سكاشن الكيمياء من 3 للآخر«11».pdf"
     },
     {
-      "id": "1KcSpprnegsDuyTrzZo6x9qVsTEFeZHyY",
-      "title": "السكشن السادس.pdf"
-    }
-  ],
-  "removed": [
+      "id": "180uy7LSSobEDZNuHUJ4zeTmXkoEjbIlE",
+      "title": "سكاشن الكيمياء و الاسكيم(مميز).pdf"
+    },
     {
-      "id": "1bPwOU42_OqUD8KArFU0fUeLiLjLu1KCZ",
-      "title": "السكشن الخامس.pdf"
+      "id": "1vFyWVomJwOgb6yR37qHSgRpgQ3VjfqPq",
+      "title": "سكيم الحامضية و القاعدية«11».pdf"
     }
   ],
+  "removed": [],
   "guessedComponents": [
     {
       "id": "1Io61XhxysHFnxnemFaezcbyNEPG9GNNA",
