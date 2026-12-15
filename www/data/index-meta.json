@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "rawPerCourse": {
-    "chemistry": 45,
+    "chemistry": 47,
     "economics": 17,
     "homeeconomics": 20,
     "math": 1,
@@ -9,13 +9,13 @@
     "zoology": 72,
     "rural": 15
   },
-  "generatedAt": "2026-12-14T23:57:37.149Z",
+  "generatedAt": "2026-12-15T17:52:32.594Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 209,
+  "materialCount": 211,
   "perCourse": {
     "chemistry": {
-      "lectures": 13,
+      "lectures": 15,
       "practical": 8
     },
     "economics": {
@@ -43,7 +43,16 @@
       "practical": 1
     }
   },
-  "added": [],
+  "added": [
+    {
+      "id": "1WjU_TztD9QYpdngYHldWizdACjx_ZWRf",
+      "title": "محاضرة المحاليل الثالثة 2025.pdf"
+    },
+    {
+      "id": "1LeyGrTRAPjVDJo-DsqHLuSWi0fFOQXl3",
+      "title": "محاضرة المحاليل الرابعة 2025.pdf"
+    }
+  ],
   "removed": [],
   "guessedComponents": [
     {

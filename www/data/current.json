@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": 9,
-  "publishedAt": "2026-12-12T21:19:42.238Z",
-  "sourceObservedAt": "2026-12-14",
+  "version": 10,
+  "publishedAt": "2026-12-15T17:52:32.650Z",
+  "sourceObservedAt": "2026-12-15",
   "courses": [
     {
       "id": "chemistry",
@@ -3411,6 +3411,15 @@
       "modified": "Nov 30"
     },
     {
+      "id": "1WjU_TztD9QYpdngYHldWizdACjx_ZWRf",
+      "title": "محاضرة المحاليل الثالثة 2025.pdf",
+      "url": "https://drive.google.com/file/d/1WjU_TztD9QYpdngYHldWizdACjx_ZWRf/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "7:35 am"
+    },
+    {
       "id": "1mMa4tCgB8nGkWCFzUXIn5-W4faE_8K5e",
       "title": "محاضرة المحاليل الثانية.pdf",
       "url": "https://drive.google.com/file/d/1mMa4tCgB8nGkWCFzUXIn5-W4faE_8K5e/view",
@@ -3418,6 +3427,15 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Dec 5"
+    },
+    {
+      "id": "1LeyGrTRAPjVDJo-DsqHLuSWi0fFOQXl3",
+      "title": "محاضرة المحاليل الرابعة 2025.pdf",
+      "url": "https://drive.google.com/file/d/1LeyGrTRAPjVDJo-DsqHLuSWi0fFOQXl3/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "7:35 am"
     },
     {
       "id": "15nLdqfgcXB3X5w983geBb6YgUDbUKNjo",
@@ -4446,24 +4464,6 @@
       "modified": "Nov 2"
     },
     {
-      "id": "1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI",
-      "title": "المحاضرة التاسعة2026-2027.pdf",
-      "url": "https://drive.google.com/file/d/1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 30"
-    },
-    {
-      "id": "1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK",
-      "title": "المحاضرة الثالثة 2027-2026.pdf",
-      "url": "https://drive.google.com/file/d/1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 2"
-    },
-    {
       "id": "1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed",
       "title": "السكشن الاول.pdf",
       "url": "https://drive.google.com/file/d/1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed/view",
@@ -4507,6 +4507,24 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Sep 27"
+    },
+    {
+      "id": "1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI",
+      "title": "المحاضرة التاسعة2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 30"
+    },
+    {
+      "id": "1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK",
+      "title": "المحاضرة الثالثة 2027-2026.pdf",
+      "url": "https://drive.google.com/file/d/1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 2"
     },
     {
       "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
@@ -5004,24 +5022,6 @@
       "modified": "Oct 23"
     },
     {
-      "id": "1xP66FuEBq53f0MusHhVSNM70W7aiYlMV",
-      "title": "كتاب نظري عربي.pdf",
-      "url": "https://drive.google.com/file/d/1xP66FuEBq53f0MusHhVSNM70W7aiYlMV/view",
-      "course": "rural",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 8"
-    },
-    {
-      "id": "1btxB6lZJ-xYVIMzwbBl3LXDcXdfNFfZk",
-      "title": "1-8-2026تطبيقات.pdf",
-      "url": "https://drive.google.com/file/d/1btxB6lZJ-xYVIMzwbBl3LXDcXdfNFfZk/view",
-      "course": "rural",
-      "component": "practical",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "1k7B-20KvYss3HviXKONuC922tKBqgH-_",
       "title": "الفصل-1-علم-الاجتماع-الريفي.pdf",
       "url": "https://drive.google.com/file/d/1k7B-20KvYss3HviXKONuC922tKBqgH-_/view",
@@ -5049,15 +5049,6 @@
       "modified": "Nov 7"
     },
     {
-      "id": "1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK",
-      "title": "الفصل-4-النظام-الإداري-في-الريف.pdf",
-      "url": "https://drive.google.com/file/d/1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK/view",
-      "course": "rural",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "1WlsRaw6aL6YjfGWwH95_YNq8hYOrjTHg",
       "title": "الفصل-5-الزراعة-والمجتمع-الريفي.pdf",
       "url": "https://drive.google.com/file/d/1WlsRaw6aL6YjfGWwH95_YNq8hYOrjTHg/view",
@@ -5067,27 +5058,9 @@
       "modified": "Nov 7"
     },
     {
-      "id": "19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24",
-      "title": "الفصل-6-الخصائص-الديموجرافية.pdf",
-      "url": "https://drive.google.com/file/d/19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24/view",
-      "course": "rural",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "1mNvhTVOYYVFGjE0953P5JnXRR6nRFA2z",
       "title": "الفصل-7-الأسرة-الريفية.pdf",
       "url": "https://drive.google.com/file/d/1mNvhTVOYYVFGjE0953P5JnXRR6nRFA2z/view",
-      "course": "rural",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
-      "id": "10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ",
-      "title": "الفصل-8-التنمية-الريفية.pdf",
-      "url": "https://drive.google.com/file/d/10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
@@ -5106,6 +5079,51 @@
       "id": "1MtUbF-rlS46P1P9Qr5R9ISZe6M5v-vrW",
       "title": "المحاضرة الرابعة مجتمع ريفي(تفريغ).pdf",
       "url": "https://drive.google.com/file/d/1MtUbF-rlS46P1P9Qr5R9ISZe6M5v-vrW/view",
+      "course": "rural",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1xP66FuEBq53f0MusHhVSNM70W7aiYlMV",
+      "title": "كتاب نظري عربي.pdf",
+      "url": "https://drive.google.com/file/d/1xP66FuEBq53f0MusHhVSNM70W7aiYlMV/view",
+      "course": "rural",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 8"
+    },
+    {
+      "id": "1btxB6lZJ-xYVIMzwbBl3LXDcXdfNFfZk",
+      "title": "1-8-2026تطبيقات.pdf",
+      "url": "https://drive.google.com/file/d/1btxB6lZJ-xYVIMzwbBl3LXDcXdfNFfZk/view",
+      "course": "rural",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK",
+      "title": "الفصل-4-النظام-الإداري-في-الريف.pdf",
+      "url": "https://drive.google.com/file/d/1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK/view",
+      "course": "rural",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24",
+      "title": "الفصل-6-الخصائص-الديموجرافية.pdf",
+      "url": "https://drive.google.com/file/d/19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24/view",
+      "course": "rural",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ",
+      "title": "الفصل-8-التنمية-الريفية.pdf",
+      "url": "https://drive.google.com/file/d/10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
