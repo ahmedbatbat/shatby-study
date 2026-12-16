@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": 10,
-  "publishedAt": "2026-12-15T17:52:32.650Z",
-  "sourceObservedAt": "2026-12-15",
+  "version": 11,
+  "publishedAt": "2026-12-16T08:18:41.367Z",
+  "sourceObservedAt": "2026-12-16",
   "courses": [
     {
       "id": "chemistry",
@@ -3417,7 +3417,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "7:35 am"
+      "modified": "Dec 15"
     },
     {
       "id": "1mMa4tCgB8nGkWCFzUXIn5-W4faE_8K5e",
@@ -3435,7 +3435,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "7:35 am"
+      "modified": "Dec 15"
     },
     {
       "id": "15nLdqfgcXB3X5w983geBb6YgUDbUKNjo",
