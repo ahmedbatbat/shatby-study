@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 11,
-  "publishedAt": "2026-12-16T08:18:41.367Z",
+  "version": 12,
+  "publishedAt": "2026-12-17T21:39:52.861Z",
   "sourceObservedAt": "2026-12-17",
   "courses": [
     {
@@ -3294,6 +3294,24 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1xJfjN91KtV6rbfqvtde3krvjq6FnvDQs",
+      "title": "المحاضرة 8 كيمياء طبيعية.pdf",
+      "url": "https://drive.google.com/file/d/1xJfjN91KtV6rbfqvtde3krvjq6FnvDQs/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:48 am"
+    },
+    {
+      "id": "1kPkY17daj4HOYB_8j1AdG7v2PZ5iYWVZ",
+      "title": "المحاضرة ال٣ كيمياء بخط الايد.pdf",
+      "url": "https://drive.google.com/file/d/1kPkY17daj4HOYB_8j1AdG7v2PZ5iYWVZ/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "11:06 am"
+    },
+    {
       "id": "1JbOj_w5qMwfsfF-1uc8bEKARiR6BtODT",
       "title": "المحاضرة الأولى كيمياء طبيعية(تفريغ).pdf",
       "url": "https://drive.google.com/file/d/1JbOj_w5qMwfsfF-1uc8bEKARiR6BtODT/view",
@@ -3301,6 +3319,15 @@
       "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
+    },
+    {
+      "id": "15Pk8JYOD7FhMGYuuRgYVrV4uaO4N907k",
+      "title": "المحاضرة الاولى-المحاليل-د. جمعه رمضان محمد-2026.pdf",
+      "url": "https://drive.google.com/file/d/15Pk8JYOD7FhMGYuuRgYVrV4uaO4N907k/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:48 am"
     },
     {
       "id": "1jPSgtWIjwMr0uDGkYzmYEoBEFf13FSt7",
@@ -3321,6 +3348,15 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1_xaNGSqyA1D47rWQoWwc1ChrfysP_siy",
+      "title": "المحاضرة الثانية-المحاليل-د. جمعه رمضان محمد-2026.pdf",
+      "url": "https://drive.google.com/file/d/1_xaNGSqyA1D47rWQoWwc1ChrfysP_siy/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:48 am"
+    },
+    {
       "id": "1L91P28w2yKNcN91LiE2-R1zFhJdem7Mx",
       "title": "المحاضرة السابعة كيمياء طبيعية.pdf",
       "url": "https://drive.google.com/file/d/1L91P28w2yKNcN91LiE2-R1zFhJdem7Mx/view",
@@ -3330,13 +3366,13 @@
       "modified": "Nov 13"
     },
     {
-      "id": "1yY3M1fJbi3GRn7ogMLsen1GqcDK1QvMr",
-      "title": "المحاضرة_الاولى_المحاليل_د_جمعه_رمضان_محمد_2026.pdf",
-      "url": "https://drive.google.com/file/d/1yY3M1fJbi3GRn7ogMLsen1GqcDK1QvMr/view",
+      "id": "1eAjgwPGUWp2t9bKULKPXVyG9PtRT93ca",
+      "title": "اول محاضرتين محاليل_إعداد البشمهندس عزالدين.pdf",
+      "url": "https://drive.google.com/file/d/1eAjgwPGUWp2t9bKULKPXVyG9PtRT93ca/view",
       "course": "chemistry",
-      "component": "lectures",
+      "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11:06 am"
     },
     {
       "id": "1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2",
@@ -3510,6 +3546,24 @@
       "modified": "Nov 30"
     },
     {
+      "id": "1jV3_sWmfqeu5n-DLN7GUCwd475qAeeAk",
+      "title": "ملخص جزء د.احمد فرحات_إعداد البشمهندس عزالدين .pdf",
+      "url": "https://drive.google.com/file/d/1jV3_sWmfqeu5n-DLN7GUCwd475qAeeAk/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "11:06 am"
+    },
+    {
+      "id": "1BnjHK8w_nn7doxTa31JVmQNmPoBgKjZ8",
+      "title": "ملخص جزء د.محمد حلمي_إعداد البشمهندس عزالدين.pdf",
+      "url": "https://drive.google.com/file/d/1BnjHK8w_nn7doxTa31JVmQNmPoBgKjZ8/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "11:06 am"
+    },
+    {
       "id": "1lpIXio6eQEw8FhmgNPlWVzF3l6cGvwNO",
       "title": "ملخص-1-المقدمة-والمحاضرة-الأولى-3.pdf",
       "url": "https://drive.google.com/file/d/1lpIXio6eQEw8FhmgNPlWVzF3l6cGvwNO/view",
@@ -3553,6 +3607,24 @@
       "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
+    },
+    {
+      "id": "10n0WZdvbLUu-g2ohShgPurvVV5iWcjFD",
+      "title": "E_Book_Ar 17101 2025-26 عملى.pdf",
+      "url": "https://drive.google.com/file/d/10n0WZdvbLUu-g2ohShgPurvVV5iWcjFD/view",
+      "course": "chemistry",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:50 am"
+    },
+    {
+      "id": "1prFOtxetKv7N6dxbYzMzjWbeApyXHbRj",
+      "title": "2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1prFOtxetKv7N6dxbYzMzjWbeApyXHbRj/view",
+      "course": "economics",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:54 am"
     },
     {
       "id": "1jEuR5F44swuZTu1QXfE3o8AKq_u8TofX",
@@ -3663,6 +3735,15 @@
       "modified": "Nov 28"
     },
     {
+      "id": "1z8pxat-dVKgQYdv474hBVH5n26n0ALC2",
+      "title": "2026محاضرات الارشاد(1+2).pdf",
+      "url": "https://drive.google.com/file/d/1z8pxat-dVKgQYdv474hBVH5n26n0ALC2/view",
+      "course": "homeeconomics",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:55 am"
+    },
+    {
       "id": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi",
       "title": "إدارة شئون الأسرة.pdf",
       "url": "https://drive.google.com/file/d/1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi/view",
@@ -3753,15 +3834,6 @@
       "modified": "Dec 10"
     },
     {
-      "id": "1fCHqrBrRGUM26TUMLN5pk6WFQX7m2Q74",
-      "title": "محاضرة (1) مجال الامومة والطفولة والرعاية الاسرية.pdf",
-      "url": "https://drive.google.com/file/d/1fCHqrBrRGUM26TUMLN5pk6WFQX7m2Q74/view",
-      "course": "homeeconomics",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 12"
-    },
-    {
       "id": "16Yj-9Myezvykp5qLwuCUzFA1_pn_LzDN",
       "title": "محاضره الأولي مبادئ الاقتصاد المنزلي إعداد إسكندر .pdf",
       "url": "https://drive.google.com/file/d/16Yj-9Myezvykp5qLwuCUzFA1_pn_LzDN/view",
@@ -3834,6 +3906,33 @@
       "modified": "Nov 11"
     },
     {
+      "id": "1tGNxFrLsGcFxUKfuDJV-rsAjh5YgaV1h",
+      "title": "2026 Lect2 Ar.pdf",
+      "url": "https://drive.google.com/file/d/1tGNxFrLsGcFxUKfuDJV-rsAjh5YgaV1h/view",
+      "course": "botany",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:39 am"
+    },
+    {
+      "id": "1uDuHACTlHjCyvEHAtoOIiwV7lnjpW4kY",
+      "title": "2026 Lect3 Ar.pdf",
+      "url": "https://drive.google.com/file/d/1uDuHACTlHjCyvEHAtoOIiwV7lnjpW4kY/view",
+      "course": "botany",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:39 am"
+    },
+    {
+      "id": "1FG-ShoTUofrGZ4ziBONTLo4KQdRoWloD",
+      "title": "2026 Lect04 Ar.pdf",
+      "url": "https://drive.google.com/file/d/1FG-ShoTUofrGZ4ziBONTLo4KQdRoWloD/view",
+      "course": "botany",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:39 am"
+    },
+    {
       "id": "1gjO1yQTdzFbojqt_ochAXj_caXMVpjbj",
       "title": "المحاضرة الأولى 101 2026.pdf",
       "url": "https://drive.google.com/file/d/1gjO1yQTdzFbojqt_ochAXj_caXMVpjbj/view",
@@ -3848,6 +3947,15 @@
       "url": "https://drive.google.com/file/d/1JZEV2IeCHBeEQjuK8QCsDj9aVgzB1frE/view",
       "course": "botany",
       "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB",
+      "title": "المحاضرة الأولى نبات(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB/view",
+      "course": "botany",
+      "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
     },
@@ -3870,6 +3978,15 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1vBno9KEvYMpcgALwue824KofQaL2MQWE",
+      "title": "المحاضرة الثالثة نبات(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1vBno9KEvYMpcgALwue824KofQaL2MQWE/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
       "id": "1KNZ_T3J1lxz7daO4wNMXziI273Zs8iz_",
       "title": "المحاضرة الثامنة نبات.pdf",
       "url": "https://drive.google.com/file/d/1KNZ_T3J1lxz7daO4wNMXziI273Zs8iz_/view",
@@ -3884,6 +4001,15 @@
       "url": "https://drive.google.com/file/d/1jfK6DRF5uHl-RqgfAFb_PgzeyG5YjtIc/view",
       "course": "botany",
       "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s",
+      "title": "المحاضرة الثانية نبات(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s/view",
+      "course": "botany",
+      "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
     },
@@ -3987,6 +4113,24 @@
       "modified": "Nov 10"
     },
     {
+      "id": "195HM_RmQvoVp4AaCEK9KFCT-l7IQYs0V",
+      "title": "2026 Section 08 root anatomy practical Ar.pdf",
+      "url": "https://drive.google.com/file/d/195HM_RmQvoVp4AaCEK9KFCT-l7IQYs0V/view",
+      "course": "botany",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:40 am"
+    },
+    {
+      "id": "1_BGJZciR7O4ewtRcfWe5kcxC5L1LhHvi",
+      "title": "2026 Section 10 Anatomy Ar- MD .pdf",
+      "url": "https://drive.google.com/file/d/1_BGJZciR7O4ewtRcfWe5kcxC5L1LhHvi/view",
+      "course": "botany",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:40 am"
+    },
+    {
       "id": "1baSAYTWV_F5OzsXfM3W5nBWMltPnJX7S",
       "title": "السكشن الأول نبات.pdf",
       "url": "https://drive.google.com/file/d/1baSAYTWV_F5OzsXfM3W5nBWMltPnJX7S/view",
@@ -4003,33 +4147,6 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Oct 2"
-    },
-    {
-      "id": "1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB",
-      "title": "المحاضرة الأولى نبات(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB/view",
-      "course": "botany",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
-      "id": "1vBno9KEvYMpcgALwue824KofQaL2MQWE",
-      "title": "المحاضرة الثالثة نبات(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1vBno9KEvYMpcgALwue824KofQaL2MQWE/view",
-      "course": "botany",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
-      "id": "1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s",
-      "title": "المحاضرة الثانية نبات(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s/view",
-      "course": "botany",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
     },
     {
       "id": "1tuG_QQCENgFRjIXZef0XYmLZ81zbb4Xr",
@@ -4446,13 +4563,13 @@
       "modified": "Dec 6"
     },
     {
-      "id": "1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV",
-      "title": "الانسجة 1+2(بوسترات).pdf",
-      "url": "https://drive.google.com/file/d/1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV/view",
-      "course": "zoology",
-      "component": "posters",
+      "id": "1ynySUJv-vcPkswAcOuu2pDowhISKwzAS",
+      "title": "Stem.pdf",
+      "url": "https://drive.google.com/file/d/1ynySUJv-vcPkswAcOuu2pDowhISKwzAS/view",
+      "course": "botany",
+      "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "8:40 am"
     },
     {
       "id": "11jSwT6ctu-YYKGgGcVPDc2Ow0ELit2rr",
@@ -4462,42 +4579,6 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Nov 2"
-    },
-    {
-      "id": "1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed",
-      "title": "السكشن الاول.pdf",
-      "url": "https://drive.google.com/file/d/1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed/view",
-      "course": "zoology",
-      "component": "practical",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
-      "id": "1cPWkF62RUf_4ECx693EOnty90SNsjRg5",
-      "title": "السكشن التاسع\\(السمكة).pdf",
-      "url": "https://drive.google.com/file/d/1cPWkF62RUf_4ECx693EOnty90SNsjRg5/view",
-      "course": "zoology",
-      "component": "practical",
-      "format": "PDF",
-      "modified": "Nov 30"
-    },
-    {
-      "id": "1h-hmgt7UJs_3B21J3Awx9B2KWLgFbBl6",
-      "title": "السكشن الثالث.pdf",
-      "url": "https://drive.google.com/file/d/1h-hmgt7UJs_3B21J3Awx9B2KWLgFbBl6/view",
-      "course": "zoology",
-      "component": "practical",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
-      "id": "1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq",
-      "title": "السكشن الثالث(بوسترات) .pdf",
-      "url": "https://drive.google.com/file/d/1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq/view",
-      "course": "zoology",
-      "component": "posters",
-      "format": "PDF",
-      "modified": "Nov 7"
     },
     {
       "id": "1LI-TPVVxVzQfDAOSBV_H7Sb12gz1e4rI",
@@ -4590,13 +4671,31 @@
       "modified": "Oct 23"
     },
     {
-      "id": "1mgXGJmAzCKEc6eFxcwlVVagPkpRah5hM",
-      "title": "نماذج و بوسترات مادة حيوان.pdf",
-      "url": "https://drive.google.com/file/d/1mgXGJmAzCKEc6eFxcwlVVagPkpRah5hM/view",
+      "id": "1lqciZhgWETvhKPUasQZUjbV7r5oqqWVT",
+      "title": "Lecture 1_Dr. Haytham Senbill (Phylum Chordata).pdf",
+      "url": "https://drive.google.com/file/d/1lqciZhgWETvhKPUasQZUjbV7r5oqqWVT/view",
       "course": "zoology",
-      "component": "posters",
+      "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "8:44 am"
+    },
+    {
+      "id": "1m3VqaYFOn6qnXLTqLz5Ci-V7jV1LynJx",
+      "title": "Lecture 2_ Dr. Haytham Senbill.pdf",
+      "url": "https://drive.google.com/file/d/1m3VqaYFOn6qnXLTqLz5Ci-V7jV1LynJx/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:44 am"
+    },
+    {
+      "id": "1YzpMqztROwSnuPOMQb6Dvru8RxgTyks3",
+      "title": "Lecture 3.pdf",
+      "url": "https://drive.google.com/file/d/1YzpMqztROwSnuPOMQb6Dvru8RxgTyks3/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "8:44 am"
     },
     {
       "id": "1L2YALjEfhREwoBmig9_33w5q4GTpm467",
@@ -4635,6 +4734,15 @@
       "modified": "Sep 23"
     },
     {
+      "id": "1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV",
+      "title": "الانسجة 1+2(بوسترات).pdf",
+      "url": "https://drive.google.com/file/d/1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV/view",
+      "course": "zoology",
+      "component": "posters",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
       "id": "1xyMlPbYM6igYoEryV_AaNvpPOayu06On",
       "title": "السكشن الاول -1.pdf",
       "url": "https://drive.google.com/file/d/1xyMlPbYM6igYoEryV_AaNvpPOayu06On/view",
@@ -4642,6 +4750,42 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Sep 23"
+    },
+    {
+      "id": "1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed",
+      "title": "السكشن الاول.pdf",
+      "url": "https://drive.google.com/file/d/1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1cPWkF62RUf_4ECx693EOnty90SNsjRg5",
+      "title": "السكشن التاسع\\(السمكة).pdf",
+      "url": "https://drive.google.com/file/d/1cPWkF62RUf_4ECx693EOnty90SNsjRg5/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "Nov 30"
+    },
+    {
+      "id": "1h-hmgt7UJs_3B21J3Awx9B2KWLgFbBl6",
+      "title": "السكشن الثالث.pdf",
+      "url": "https://drive.google.com/file/d/1h-hmgt7UJs_3B21J3Awx9B2KWLgFbBl6/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq",
+      "title": "السكشن الثالث(بوسترات) .pdf",
+      "url": "https://drive.google.com/file/d/1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq/view",
+      "course": "zoology",
+      "component": "posters",
+      "format": "PDF",
+      "modified": "Nov 7"
     },
     {
       "id": "1QDDP6FArY9Gl2OPYhO3hs4iJacRu8Le6",
@@ -4714,6 +4858,15 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Nov 30"
+    },
+    {
+      "id": "1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5",
+      "title": "العملي كامل.pdf",
+      "url": "https://drive.google.com/file/d/1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5/view",
+      "course": "zoology",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "11:05 am"
     },
     {
       "id": "1gHRYnl5Y9n5N5kSSJZkFiSQfr_4k5Xt7",
@@ -4887,6 +5040,15 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1ISBgIpKLExqEqBQZPlYkarv9YGs1z0Dx",
+      "title": "علم الحيوان - مراجعة الشفوي - 11 محاضرة-0130841d.pdf",
+      "url": "https://drive.google.com/file/d/1ISBgIpKLExqEqBQZPlYkarv9YGs1z0Dx/view",
+      "course": "zoology",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "11:05 am"
+    },
+    {
       "id": "1nWzyng_XQrkNVxPW11uIlzpxbWO-CBV_",
       "title": "كراسه الإجابات علي الأربع محاضرات علم الحيوان إعداد إسكندر .pdf",
       "url": "https://drive.google.com/file/d/1nWzyng_XQrkNVxPW11uIlzpxbWO-CBV_/view",
@@ -4914,6 +5076,15 @@
       "modified": "Dec 10"
     },
     {
+      "id": "1RhcSWAn3buuNvxU5OdNGdKf2wLHigSxV",
+      "title": "مراجعة عملي حيوان«11».pdf",
+      "url": "https://drive.google.com/file/d/1RhcSWAn3buuNvxU5OdNGdKf2wLHigSxV/view",
+      "course": "zoology",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "9:27 am"
+    },
+    {
       "id": "1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA",
       "title": "مراجعة.pdf",
       "url": "https://drive.google.com/file/d/1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA/view",
@@ -4921,6 +5092,15 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Dec 10"
+    },
+    {
+      "id": "1O8m9UdQBAPNRTJNy2-E634g8tcB_v8j2",
+      "title": "ملخص العملي (القبائل).pdf",
+      "url": "https://drive.google.com/file/d/1O8m9UdQBAPNRTJNy2-E634g8tcB_v8j2/view",
+      "course": "zoology",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "11:07 am"
     },
     {
       "id": "1ve3zu-KgZ28bh-stDdMGfPasAg_v58LA",
@@ -4939,6 +5119,15 @@
       "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
+    },
+    {
+      "id": "1mgXGJmAzCKEc6eFxcwlVVagPkpRah5hM",
+      "title": "نماذج و بوسترات مادة حيوان.pdf",
+      "url": "https://drive.google.com/file/d/1mgXGJmAzCKEc6eFxcwlVVagPkpRah5hM/view",
+      "course": "zoology",
+      "component": "posters",
+      "format": "PDF",
+      "modified": "Nov 10"
     },
     {
       "id": "19ayOMAUOXxcfUOX-kXr1S3BpgGVX3QoW",
@@ -4977,6 +5166,24 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1BLfPEM_uznfPOQGkaKIbwoWIYIrj3-rV",
+      "title": "p.p sec 9 السمكة.pdf",
+      "url": "https://drive.google.com/file/d/1BLfPEM_uznfPOQGkaKIbwoWIYIrj3-rV/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:45 am"
+    },
+    {
+      "id": "1XAi1QvLV2ZWwjkFszZ4Ch7amn-T9Rk2l",
+      "title": "p.p sec10 frog.pdf",
+      "url": "https://drive.google.com/file/d/1XAi1QvLV2ZWwjkFszZ4Ch7amn-T9Rk2l/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:45 am"
+    },
+    {
       "id": "1OepfdMrwZDQki29AL_Zmit8tOSyxUTDS",
       "title": "PDF_Reader_السكشن 3.pdf",
       "url": "https://drive.google.com/file/d/1OepfdMrwZDQki29AL_Zmit8tOSyxUTDS/view",
@@ -4993,6 +5200,42 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Oct 13"
+    },
+    {
+      "id": "1Ef2nrWrZ1tyNYRextUFY7wL_5FHo9JsA",
+      "title": "PDF_Reader_سكشن الارنب.pdf",
+      "url": "https://drive.google.com/file/d/1Ef2nrWrZ1tyNYRextUFY7wL_5FHo9JsA/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:45 am"
+    },
+    {
+      "id": "1kObkS4pf6U87X4UmMBImbzGSajwmo1WZ",
+      "title": "PDF_Reader_سكشن السمكة.pdf",
+      "url": "https://drive.google.com/file/d/1kObkS4pf6U87X4UmMBImbzGSajwmo1WZ/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:45 am"
+    },
+    {
+      "id": "12_6OKdjcc8RpfYhQx_uLCmUOnLVK0_Ch",
+      "title": "PDF_Reader_سكشن الضفدعة.pdf",
+      "url": "https://drive.google.com/file/d/12_6OKdjcc8RpfYhQx_uLCmUOnLVK0_Ch/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:45 am"
+    },
+    {
+      "id": "1xsnOo9GfXbPf_zrIeZBVnAKtYkFaOxmv",
+      "title": "PDF_Reader_مراجعة النماذج.pdf",
+      "url": "https://drive.google.com/file/d/1xsnOo9GfXbPf_zrIeZBVnAKtYkFaOxmv/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:45 am"
     },
     {
       "id": "19tXMY4bK-YBAkrp5rmzToTMgVqZauu6T",
@@ -5013,6 +5256,24 @@
       "modified": "Nov 11"
     },
     {
+      "id": "1TVs7n9bg1R1GZCnYaRdhtfgAodWlackv",
+      "title": "PDF_Reader_Section(10).pdf",
+      "url": "https://drive.google.com/file/d/1TVs7n9bg1R1GZCnYaRdhtfgAodWlackv/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "8:45 am"
+    },
+    {
+      "id": "1k4-ibwdfaMbw3_QriXHCnc_vmpfD7yzY",
+      "title": "PDF_Reader_Section(11).pptx",
+      "url": "https://drive.google.com/file/d/1k4-ibwdfaMbw3_QriXHCnc_vmpfD7yzY/view",
+      "course": "zoology",
+      "component": "practical",
+      "format": "PPTX",
+      "modified": "8:45 am"
+    },
+    {
       "id": "1FSEez3Azjd6xn4yfTzPesqLKGIXn1iGX",
       "title": "Practical Zoology 2026.pdf",
       "url": "https://drive.google.com/file/d/1FSEez3Azjd6xn4yfTzPesqLKGIXn1iGX/view",
@@ -5022,13 +5283,13 @@
       "modified": "Oct 23"
     },
     {
-      "id": "1k7B-20KvYss3HviXKONuC922tKBqgH-_",
-      "title": "الفصل-1-علم-الاجتماع-الريفي.pdf",
-      "url": "https://drive.google.com/file/d/1k7B-20KvYss3HviXKONuC922tKBqgH-_/view",
+      "id": "1iBnwNlQh_4A0e4qO7YAsHqqnmVqlpqQy",
+      "title": "__دليل_مقرر_قضايا_مجتمعية_[1].pdf",
+      "url": "https://drive.google.com/file/d/1iBnwNlQh_4A0e4qO7YAsHqqnmVqlpqQy/view",
       "course": "rural",
-      "component": "summaries",
+      "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "8:55 am"
     },
     {
       "id": "1-wtM_RrfPKMw5ODYx4XPPi9JEuEoYnN7",
@@ -5049,9 +5310,27 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK",
+      "title": "الفصل-4-النظام-الإداري-في-الريف.pdf",
+      "url": "https://drive.google.com/file/d/1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK/view",
+      "course": "rural",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
       "id": "1WlsRaw6aL6YjfGWwH95_YNq8hYOrjTHg",
       "title": "الفصل-5-الزراعة-والمجتمع-الريفي.pdf",
       "url": "https://drive.google.com/file/d/1WlsRaw6aL6YjfGWwH95_YNq8hYOrjTHg/view",
+      "course": "rural",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24",
+      "title": "الفصل-6-الخصائص-الديموجرافية.pdf",
+      "url": "https://drive.google.com/file/d/19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
@@ -5067,18 +5346,9 @@
       "modified": "Nov 7"
     },
     {
-      "id": "1Ts5ry9s4SiEsc633ktZ0jlvlvHA_KMub",
-      "title": "المحاضرة الأولى و الثانية مجتمع ريفي(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1Ts5ry9s4SiEsc633ktZ0jlvlvHA_KMub/view",
-      "course": "rural",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
-      "id": "1MtUbF-rlS46P1P9Qr5R9ISZe6M5v-vrW",
-      "title": "المحاضرة الرابعة مجتمع ريفي(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1MtUbF-rlS46P1P9Qr5R9ISZe6M5v-vrW/view",
+      "id": "10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ",
+      "title": "الفصل-8-التنمية-الريفية.pdf",
+      "url": "https://drive.google.com/file/d/10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
@@ -5103,27 +5373,27 @@
       "modified": "Nov 7"
     },
     {
-      "id": "1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK",
-      "title": "الفصل-4-النظام-الإداري-في-الريف.pdf",
-      "url": "https://drive.google.com/file/d/1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK/view",
+      "id": "1k7B-20KvYss3HviXKONuC922tKBqgH-_",
+      "title": "الفصل-1-علم-الاجتماع-الريفي.pdf",
+      "url": "https://drive.google.com/file/d/1k7B-20KvYss3HviXKONuC922tKBqgH-_/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
     },
     {
-      "id": "19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24",
-      "title": "الفصل-6-الخصائص-الديموجرافية.pdf",
-      "url": "https://drive.google.com/file/d/19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24/view",
+      "id": "1Ts5ry9s4SiEsc633ktZ0jlvlvHA_KMub",
+      "title": "المحاضرة الأولى و الثانية مجتمع ريفي(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1Ts5ry9s4SiEsc633ktZ0jlvlvHA_KMub/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
     },
     {
-      "id": "10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ",
-      "title": "الفصل-8-التنمية-الريفية.pdf",
-      "url": "https://drive.google.com/file/d/10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ/view",
+      "id": "1MtUbF-rlS46P1P9Qr5R9ISZe6M5v-vrW",
+      "title": "المحاضرة الرابعة مجتمع ريفي(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1MtUbF-rlS46P1P9Qr5R9ISZe6M5v-vrW/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",

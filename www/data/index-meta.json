@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "rawPerCourse": {
-    "chemistry": 47,
-    "economics": 17,
-    "homeeconomics": 20,
+    "chemistry": 55,
+    "economics": 18,
+    "homeeconomics": 21,
     "math": 1,
-    "botany": 75,
-    "zoology": 72,
-    "rural": 15
+    "botany": 81,
+    "zoology": 88,
+    "rural": 16
   },
-  "generatedAt": "2026-12-17T12:07:53.200Z",
+  "generatedAt": "2026-12-17T21:39:52.802Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 211,
+  "materialCount": 241,
   "perCourse": {
     "chemistry": {
-      "lectures": 15,
-      "practical": 8
+      "lectures": 17,
+      "practical": 9
     },
     "economics": {
-      "lectures": 9,
+      "lectures": 10,
       "practical": 0
     },
     "homeeconomics": {
@@ -31,21 +31,164 @@
       "practical": 0
     },
     "botany": {
-      "lectures": 16,
-      "practical": 39
+      "lectures": 19,
+      "practical": 42
     },
     "zoology": {
-      "lectures": 13,
-      "practical": 25
+      "lectures": 16,
+      "practical": 33
     },
     "rural": {
-      "lectures": 1,
+      "lectures": 2,
       "practical": 1
     }
   },
-  "added": [],
-  "removed": [],
+  "added": [
+    {
+      "id": "1xJfjN91KtV6rbfqvtde3krvjq6FnvDQs",
+      "title": "المحاضرة 8 كيمياء طبيعية.pdf"
+    },
+    {
+      "id": "1kPkY17daj4HOYB_8j1AdG7v2PZ5iYWVZ",
+      "title": "المحاضرة ال٣ كيمياء بخط الايد.pdf"
+    },
+    {
+      "id": "15Pk8JYOD7FhMGYuuRgYVrV4uaO4N907k",
+      "title": "المحاضرة الاولى-المحاليل-د. جمعه رمضان محمد-2026.pdf"
+    },
+    {
+      "id": "1_xaNGSqyA1D47rWQoWwc1ChrfysP_siy",
+      "title": "المحاضرة الثانية-المحاليل-د. جمعه رمضان محمد-2026.pdf"
+    },
+    {
+      "id": "1eAjgwPGUWp2t9bKULKPXVyG9PtRT93ca",
+      "title": "اول محاضرتين محاليل_إعداد البشمهندس عزالدين.pdf"
+    },
+    {
+      "id": "1jV3_sWmfqeu5n-DLN7GUCwd475qAeeAk",
+      "title": "ملخص جزء د.احمد فرحات_إعداد البشمهندس عزالدين .pdf"
+    },
+    {
+      "id": "1BnjHK8w_nn7doxTa31JVmQNmPoBgKjZ8",
+      "title": "ملخص جزء د.محمد حلمي_إعداد البشمهندس عزالدين.pdf"
+    },
+    {
+      "id": "10n0WZdvbLUu-g2ohShgPurvVV5iWcjFD",
+      "title": "E_Book_Ar 17101 2025-26 عملى.pdf"
+    },
+    {
+      "id": "1prFOtxetKv7N6dxbYzMzjWbeApyXHbRj",
+      "title": "2026-2027.pdf"
+    },
+    {
+      "id": "1z8pxat-dVKgQYdv474hBVH5n26n0ALC2",
+      "title": "2026محاضرات الارشاد(1+2).pdf"
+    },
+    {
+      "id": "1tGNxFrLsGcFxUKfuDJV-rsAjh5YgaV1h",
+      "title": "2026 Lect2 Ar.pdf"
+    },
+    {
+      "id": "1uDuHACTlHjCyvEHAtoOIiwV7lnjpW4kY",
+      "title": "2026 Lect3 Ar.pdf"
+    },
+    {
+      "id": "1FG-ShoTUofrGZ4ziBONTLo4KQdRoWloD",
+      "title": "2026 Lect04 Ar.pdf"
+    },
+    {
+      "id": "195HM_RmQvoVp4AaCEK9KFCT-l7IQYs0V",
+      "title": "2026 Section 08 root anatomy practical Ar.pdf"
+    },
+    {
+      "id": "1_BGJZciR7O4ewtRcfWe5kcxC5L1LhHvi",
+      "title": "2026 Section 10 Anatomy Ar- MD .pdf"
+    },
+    {
+      "id": "1ynySUJv-vcPkswAcOuu2pDowhISKwzAS",
+      "title": "Stem.pdf"
+    },
+    {
+      "id": "1lqciZhgWETvhKPUasQZUjbV7r5oqqWVT",
+      "title": "Lecture 1_Dr. Haytham Senbill (Phylum Chordata).pdf"
+    },
+    {
+      "id": "1m3VqaYFOn6qnXLTqLz5Ci-V7jV1LynJx",
+      "title": "Lecture 2_ Dr. Haytham Senbill.pdf"
+    },
+    {
+      "id": "1YzpMqztROwSnuPOMQb6Dvru8RxgTyks3",
+      "title": "Lecture 3.pdf"
+    },
+    {
+      "id": "1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5",
+      "title": "العملي كامل.pdf"
+    },
+    {
+      "id": "1ISBgIpKLExqEqBQZPlYkarv9YGs1z0Dx",
+      "title": "علم الحيوان - مراجعة الشفوي - 11 محاضرة-0130841d.pdf"
+    },
+    {
+      "id": "1RhcSWAn3buuNvxU5OdNGdKf2wLHigSxV",
+      "title": "مراجعة عملي حيوان«11».pdf"
+    },
+    {
+      "id": "1O8m9UdQBAPNRTJNy2-E634g8tcB_v8j2",
+      "title": "ملخص العملي (القبائل).pdf"
+    },
+    {
+      "id": "1BLfPEM_uznfPOQGkaKIbwoWIYIrj3-rV",
+      "title": "p.p sec 9 السمكة.pdf"
+    },
+    {
+      "id": "1XAi1QvLV2ZWwjkFszZ4Ch7amn-T9Rk2l",
+      "title": "p.p sec10 frog.pdf"
+    },
+    {
+      "id": "1Ef2nrWrZ1tyNYRextUFY7wL_5FHo9JsA",
+      "title": "PDF_Reader_سكشن الارنب.pdf"
+    },
+    {
+      "id": "1kObkS4pf6U87X4UmMBImbzGSajwmo1WZ",
+      "title": "PDF_Reader_سكشن السمكة.pdf"
+    },
+    {
+      "id": "12_6OKdjcc8RpfYhQx_uLCmUOnLVK0_Ch",
+      "title": "PDF_Reader_سكشن الضفدعة.pdf"
+    },
+    {
+      "id": "1xsnOo9GfXbPf_zrIeZBVnAKtYkFaOxmv",
+      "title": "PDF_Reader_مراجعة النماذج.pdf"
+    },
+    {
+      "id": "1TVs7n9bg1R1GZCnYaRdhtfgAodWlackv",
+      "title": "PDF_Reader_Section(10).pdf"
+    },
+    {
+      "id": "1k4-ibwdfaMbw3_QriXHCnc_vmpfD7yzY",
+      "title": "PDF_Reader_Section(11).pptx"
+    },
+    {
+      "id": "1iBnwNlQh_4A0e4qO7YAsHqqnmVqlpqQy",
+      "title": "__دليل_مقرر_قضايا_مجتمعية_[1].pdf"
+    }
+  ],
+  "removed": [
+    {
+      "id": "1yY3M1fJbi3GRn7ogMLsen1GqcDK1QvMr",
+      "title": "المحاضرة_الاولى_المحاليل_د_جمعه_رمضان_محمد_2026.pdf"
+    },
+    {
+      "id": "1fCHqrBrRGUM26TUMLN5pk6WFQX7m2Q74",
+      "title": "محاضرة (1) مجال الامومة والطفولة والرعاية الاسرية.pdf"
+    }
+  ],
   "guessedComponents": [
+    {
+      "id": "1prFOtxetKv7N6dxbYzMzjWbeApyXHbRj",
+      "name": "2026-2027.pdf",
+      "component": "lectures"
+    },
     {
       "id": "1Io61XhxysHFnxnemFaezcbyNEPG9GNNA",
       "name": "مجال الامومة والطفولة 2026.pdf",
@@ -129,6 +272,11 @@
       "kept": "1i6wopiddWWUJxRq56csoErpw65G9qlBd"
     },
     {
+      "id": "1yY3M1fJbi3GRn7ogMLsen1GqcDK1QvMr",
+      "name": "المحاضرة_الاولى_المحاليل_د_جمعه_رمضان_محمد_2026.pdf",
+      "kept": "15Pk8JYOD7FhMGYuuRgYVrV4uaO4N907k"
+    },
+    {
       "id": "1Umn93oCWnZqK__qyJ9NO3RU1m6_FQLge",
       "name": "تطبيق المحاضرة الاولى.docx",
       "kept": "1eVFvxCtwiDMybaLn87GVOdkjWvKmAWr1"
@@ -152,6 +300,11 @@
       "id": "1ivowhUsKG47zfKpMHgstdfsDbo4ZXA1d",
       "name": "نظرية العرض.pdf",
       "kept": "16_JLyTHPxm4ND6h6WXP9WisgcjUmGFRq"
+    },
+    {
+      "id": "1n6kofUiaIj9n4pjyyEvK99tvHsjX-C6o",
+      "name": "إدارة شئون الأسرة.pdf",
+      "kept": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi"
     },
     {
       "id": "1vDJHuwmb6qwWOyBTXESdGg2qH9UzHBFl",
@@ -207,6 +360,11 @@
       "id": "1f25eCA-2d7n5Qzs9CYmXX_zu7PH2hjyx",
       "name": "السكشن الثاني.pdf",
       "kept": "1XL8MJu5dvQseYsqmCF3rGfMll1yzeaI1"
+    },
+    {
+      "id": "1zynfB6aHgyd9AGfTkUJgfpG38tQ3uXU9",
+      "name": "مراجعة.pdf",
+      "kept": "1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA"
     },
     {
       "id": "1d6EROfVp_7EjlWAVwXylkQEox1hfnfM0",
