@@ -6,13 +6,13 @@
     "homeeconomics": 21,
     "math": 1,
     "botany": 81,
-    "zoology": 88,
+    "zoology": 89,
     "rural": 16
   },
-  "generatedAt": "2026-12-18T17:09:23.899Z",
+  "generatedAt": "2026-12-18T21:28:02.563Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 241,
+  "materialCount": 242,
   "perCourse": {
     "chemistry": {
       "lectures": 17,
@@ -36,14 +36,19 @@
     },
     "zoology": {
       "lectures": 16,
-      "practical": 33
+      "practical": 34
     },
     "rural": {
       "lectures": 2,
       "practical": 1
     }
   },
-  "added": [],
+  "added": [
+    {
+      "id": "1PSo9sN3jfoeCGBmk9Vn1KX1uqKAHK_2Z",
+      "title": "السكشن الحادي عشر (الأرنب).pdf"
+    }
+  ],
   "removed": [],
   "guessedComponents": [
     {
