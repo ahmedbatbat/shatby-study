@@ -5,14 +5,14 @@
     "economics": 18,
     "homeeconomics": 21,
     "math": 1,
-    "botany": 81,
+    "botany": 83,
     "zoology": 89,
     "rural": 16
   },
-  "generatedAt": "2026-12-19T11:16:34.640Z",
+  "generatedAt": "2026-12-19T16:18:14.454Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 244,
+  "materialCount": 246,
   "perCourse": {
     "chemistry": {
       "lectures": 19,
@@ -32,7 +32,7 @@
     },
     "botany": {
       "lectures": 19,
-      "practical": 42
+      "practical": 44
     },
     "zoology": {
       "lectures": 16,
@@ -43,7 +43,16 @@
       "practical": 1
     }
   },
-  "added": [],
+  "added": [
+    {
+      "id": "1S19cPCaneYxgzQNnIl_2YjkyFUSu06ef",
+      "title": "التحورات الهوائية للأوراق و السوق.pdf"
+    },
+    {
+      "id": "16H5vcMeA0KIVwL10as093LQ_IfCWr8Yp",
+      "title": "Section 05.pdf"
+    }
+  ],
   "removed": [],
   "guessedComponents": [
     {

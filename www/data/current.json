@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 16,
-  "publishedAt": "2026-12-19T11:16:34.694Z",
+  "version": 17,
+  "publishedAt": "2026-12-19T16:18:14.502Z",
   "sourceObservedAt": "2026-12-19",
   "courses": [
     {
@@ -3363,7 +3363,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "6:20 pm"
+      "modified": "Dec 18"
     },
     {
       "id": "1L91P28w2yKNcN91LiE2-R1zFhJdem7Mx",
@@ -3381,7 +3381,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "FILE",
-      "modified": "6:31 pm"
+      "modified": "Dec 18"
     },
     {
       "id": "1eAjgwPGUWp2t9bKULKPXVyG9PtRT93ca",
@@ -4149,6 +4149,15 @@
       "modified": "Dec 17"
     },
     {
+      "id": "1S19cPCaneYxgzQNnIl_2YjkyFUSu06ef",
+      "title": "التحورات الهوائية للأوراق و السوق.pdf",
+      "url": "https://drive.google.com/file/d/1S19cPCaneYxgzQNnIl_2YjkyFUSu06ef/view",
+      "course": "botany",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "5:31 am"
+    },
+    {
       "id": "1baSAYTWV_F5OzsXfM3W5nBWMltPnJX7S",
       "title": "السكشن الأول نبات.pdf",
       "url": "https://drive.google.com/file/d/1baSAYTWV_F5OzsXfM3W5nBWMltPnJX7S/view",
@@ -4552,6 +4561,15 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Nov 7"
+    },
+    {
+      "id": "16H5vcMeA0KIVwL10as093LQ_IfCWr8Yp",
+      "title": "Section 05.pdf",
+      "url": "https://drive.google.com/file/d/16H5vcMeA0KIVwL10as093LQ_IfCWr8Yp/view",
+      "course": "botany",
+      "component": "practical",
+      "format": "PDF",
+      "modified": "5:31 am"
     },
     {
       "id": "1NgmH10O3XRM_iSR2MN1rG1TGMv1RL0r7",
