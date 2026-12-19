@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": 14,
-  "publishedAt": "2026-12-18T21:28:02.608Z",
-  "sourceObservedAt": "2026-12-18",
+  "version": 15,
+  "publishedAt": "2026-12-19T03:10:55.836Z",
+  "sourceObservedAt": "2026-12-19",
   "courses": [
     {
       "id": "chemistry",
@@ -3357,6 +3357,15 @@
       "modified": "Dec 17"
     },
     {
+      "id": "1s-Ow85mYLM0Jny3VSFS7I9HHRm_6CvKt",
+      "title": "المحاضرة الرابعة -المحاليل-د. جمعه رمضان-2025._pdf.urlgd.com.pdf",
+      "url": "https://drive.google.com/file/d/1s-Ow85mYLM0Jny3VSFS7I9HHRm_6CvKt/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "6:20 pm"
+    },
+    {
       "id": "1L91P28w2yKNcN91LiE2-R1zFhJdem7Mx",
       "title": "المحاضرة السابعة كيمياء طبيعية.pdf",
       "url": "https://drive.google.com/file/d/1L91P28w2yKNcN91LiE2-R1zFhJdem7Mx/view",
@@ -3364,6 +3373,15 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Nov 13"
+    },
+    {
+      "id": "17zlyBEGATMeNot8u_L0gHD-UI4hAyT2p",
+      "title": "المحاضره التالته - المحاليل ـ د. جمعة رمضان 2025",
+      "url": "https://drive.google.com/file/d/17zlyBEGATMeNot8u_L0gHD-UI4hAyT2p/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "FILE",
+      "modified": "6:31 pm"
     },
     {
       "id": "1eAjgwPGUWp2t9bKULKPXVyG9PtRT93ca",

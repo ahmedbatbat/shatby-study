@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "rawPerCourse": {
-    "chemistry": 55,
+    "chemistry": 57,
     "economics": 18,
     "homeeconomics": 21,
     "math": 1,
@@ -9,13 +9,13 @@
     "zoology": 89,
     "rural": 16
   },
-  "generatedAt": "2026-12-18T21:28:02.563Z",
+  "generatedAt": "2026-12-19T03:10:55.773Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 242,
+  "materialCount": 244,
   "perCourse": {
     "chemistry": {
-      "lectures": 17,
+      "lectures": 19,
       "practical": 9
     },
     "economics": {
@@ -45,8 +45,12 @@
   },
   "added": [
     {
-      "id": "1PSo9sN3jfoeCGBmk9Vn1KX1uqKAHK_2Z",
-      "title": "السكشن الحادي عشر (الأرنب).pdf"
+      "id": "1s-Ow85mYLM0Jny3VSFS7I9HHRm_6CvKt",
+      "title": "المحاضرة الرابعة -المحاليل-د. جمعه رمضان-2025._pdf.urlgd.com.pdf"
+    },
+    {
+      "id": "17zlyBEGATMeNot8u_L0gHD-UI4hAyT2p",
+      "title": "المحاضره التالته - المحاليل ـ د. جمعة رمضان 2025"
     }
   ],
   "removed": [],
