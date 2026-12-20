@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 17,
-  "publishedAt": "2026-12-19T16:18:14.502Z",
+  "version": 18,
+  "publishedAt": "2026-12-20T11:26:18.266Z",
   "sourceObservedAt": "2026-12-20",
   "courses": [
     {
@@ -4155,7 +4155,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "5:31 am"
+      "modified": "Dec 19"
     },
     {
       "id": "1baSAYTWV_F5OzsXfM3W5nBWMltPnJX7S",
@@ -4569,7 +4569,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "5:31 am"
+      "modified": "Dec 19"
     },
     {
       "id": "1NgmH10O3XRM_iSR2MN1rG1TGMv1RL0r7",
