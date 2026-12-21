@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 19,
-  "publishedAt": "2026-12-21T13:53:00.652Z",
+  "version": 20,
+  "publishedAt": "2026-12-21T23:57:26.507Z",
   "sourceObservedAt": "2026-12-21",
   "courses": [
     {
@@ -3393,6 +3393,24 @@
       "modified": "Dec 17"
     },
     {
+      "id": "1lMthJMqWD5UFxCBGT9dF451yeBPbTMu_",
+      "title": "بنك_أسئلة_الكيمياء_صح_وخطأ-290befa2.pdf",
+      "url": "https://drive.google.com/file/d/1lMthJMqWD5UFxCBGT9dF451yeBPbTMu_/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:34 pm"
+    },
+    {
+      "id": "150GQ3xMUg7MCNrhQTGZSXG8IIhtVpNkQ",
+      "title": "بنك_أسئلة_الكيمياء_مقالي_واختيار_من_متعدد-a6be37cd.pdf",
+      "url": "https://drive.google.com/file/d/150GQ3xMUg7MCNrhQTGZSXG8IIhtVpNkQ/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:34 pm"
+    },
+    {
       "id": "1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2",
       "title": "سكاشن الكيمياء من 3 للآخر«11».pdf",
       "url": "https://drive.google.com/file/d/1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2/view",
@@ -3427,6 +3445,51 @@
       "component": "summaries",
       "format": "PDF",
       "modified": "Dec 11"
+    },
+    {
+      "id": "1qmyglVTFKLViWBQZ7sCRc5vrhONsGIE8",
+      "title": "كيمياء 1 التركيب الذري.pdf",
+      "url": "https://drive.google.com/file/d/1qmyglVTFKLViWBQZ7sCRc5vrhONsGIE8/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:33 pm"
+    },
+    {
+      "id": "1fuPGcRRUR9mlWfaoVednTW5l0wZVawA5",
+      "title": "كيمياء 2 الغازات.pdf",
+      "url": "https://drive.google.com/file/d/1fuPGcRRUR9mlWfaoVednTW5l0wZVawA5/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:33 pm"
+    },
+    {
+      "id": "16FjIwV_HjL7DXjZRj-OTLsMP8HThO2JD",
+      "title": "كيمياء 3 المحاليل والغرويات.pdf",
+      "url": "https://drive.google.com/file/d/16FjIwV_HjL7DXjZRj-OTLsMP8HThO2JD/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:33 pm"
+    },
+    {
+      "id": "1SR8SJ3GobikZpQXwmMS6piy5B2H_gFhr",
+      "title": "كيمياء 4 إجابات الشفوي.pdf",
+      "url": "https://drive.google.com/file/d/1SR8SJ3GobikZpQXwmMS6piy5B2H_gFhr/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:33 pm"
+    },
+    {
+      "id": "1nJ5V9YlHUWFnHQ8M1lxkqfWWGShjj4X3",
+      "title": "كيمياء_17101_المرجع_الشامل_شرح_12_محاضرة.pdf",
+      "url": "https://drive.google.com/file/d/1nJ5V9YlHUWFnHQ8M1lxkqfWWGShjj4X3/view",
+      "course": "chemistry",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:34 pm"
     },
     {
       "id": "1636b5Cop-xrb2T0jU_UHw69R1dCW5a5t",
@@ -3655,12 +3718,12 @@
     },
     {
       "id": "1jEuR5F44swuZTu1QXfE3o8AKq_u8TofX",
-      "title": "المحاضرة الأولى اقتصاد عام (تفريغي).pdf",
+      "title": "المحاضرة الأولى اقتصاد عام «11».pdf",
       "url": "https://drive.google.com/file/d/1jEuR5F44swuZTu1QXfE3o8AKq_u8TofX/view",
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "2:39 pm"
     },
     {
       "id": "1Qhj3DIsSAMmMVhd5IPFWq0ESiUWBxLga",
@@ -3696,7 +3759,16 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "2:39 pm"
+    },
+    {
+      "id": "1ZkndXK1cSuqr-KT7vJSeO88L4rdWOb1o",
+      "title": "بنك_تدريبات_علم_الاقتصاد_العام.pdf",
+      "url": "https://drive.google.com/file/d/1ZkndXK1cSuqr-KT7vJSeO88L4rdWOb1o/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:42 pm"
     },
     {
       "id": "1eVFvxCtwiDMybaLn87GVOdkjWvKmAWr1",
@@ -3735,6 +3807,96 @@
       "modified": "Nov 7"
     },
     {
+      "id": "1Nr9bY0aV5TjL8blD7PYZrGMrvV4twKUh",
+      "title": "ملخص اقتصاد عام . إعداد محمد نصر .pdf",
+      "url": "https://drive.google.com/file/d/1Nr9bY0aV5TjL8blD7PYZrGMrvV4twKUh/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:03 pm"
+    },
+    {
+      "id": "1n4nOPGDmMtvqp-CUaWr7u0jT1ncuB-v4",
+      "title": "ملخص_الاقتصاد_الكتاب_كامل.pdf",
+      "url": "https://drive.google.com/file/d/1n4nOPGDmMtvqp-CUaWr7u0jT1ncuB-v4/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "1rWG_XoVcizs-a-mqf66L3Rqfc6YPPWFl",
+      "title": "ملخص_الاقتصاد_شامل_فصول_1-3.pdf",
+      "url": "https://drive.google.com/file/d/1rWG_XoVcizs-a-mqf66L3Rqfc6YPPWFl/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "1PZTnNd7UpsbNCNk3j6NgchUUJvIsQZFv",
+      "title": "ملخص_الفصل_1.pdf",
+      "url": "https://drive.google.com/file/d/1PZTnNd7UpsbNCNk3j6NgchUUJvIsQZFv/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "10UtISq3KYiIsUPIY54JEPEThLf43fHWa",
+      "title": "ملخص_الفصل_2.pdf",
+      "url": "https://drive.google.com/file/d/10UtISq3KYiIsUPIY54JEPEThLf43fHWa/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "182pnPxMfhhuueIJwB_GM_gIW9275Iv0y",
+      "title": "ملخص_الفصل_3.pdf",
+      "url": "https://drive.google.com/file/d/182pnPxMfhhuueIJwB_GM_gIW9275Iv0y/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "1sjrIi7FYjWe56uo2BWoAAeO0ikPioit2",
+      "title": "ملخص_الفصل_4.pdf",
+      "url": "https://drive.google.com/file/d/1sjrIi7FYjWe56uo2BWoAAeO0ikPioit2/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "1Qqu6J8VBSJwEHTgrQDsMDB1RN-haFwzf",
+      "title": "ملخص_الفصل_5.pdf",
+      "url": "https://drive.google.com/file/d/1Qqu6J8VBSJwEHTgrQDsMDB1RN-haFwzf/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "1DBUa9k7eNBvGhvgGfgcVnKwEaV_mXK1n",
+      "title": "ملخص_الفصل_6.pdf",
+      "url": "https://drive.google.com/file/d/1DBUa9k7eNBvGhvgGfgcVnKwEaV_mXK1n/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:21 pm"
+    },
+    {
+      "id": "1cnNkIOvr878DVsj88e9EW0KxHWEIAEs1",
+      "title": "ملخص_علم_الاقتصاد_العام_مراجعة_سريعة.pdf",
+      "url": "https://drive.google.com/file/d/1cnNkIOvr878DVsj88e9EW0KxHWEIAEs1/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:42 pm"
+    },
+    {
       "id": "1E0jSsNP9gWyVgN2_uacatZ2xZi24MbDF",
       "title": "نظرية الطلب.pdf",
       "url": "https://drive.google.com/file/d/1E0jSsNP9gWyVgN2_uacatZ2xZi24MbDF/view",
@@ -3751,6 +3913,15 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Nov 9"
+    },
+    {
+      "id": "1WmcsFn0i-UMAkP11roL8wvz8QfeMRmOa",
+      "title": "Lecture 8 اقتصاد عام.pdf",
+      "url": "https://drive.google.com/file/d/1WmcsFn0i-UMAkP11roL8wvz8QfeMRmOa/view",
+      "course": "economics",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "2:03 pm"
     },
     {
       "id": "1hES9wJmC60FcZp-1Wbd8UWuHmmcExVu8",
@@ -3978,15 +4149,6 @@
       "modified": "Nov 7"
     },
     {
-      "id": "1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB",
-      "title": "المحاضرة الأولى نبات(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB/view",
-      "course": "botany",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "1MIdYCfWzH0zK-Y71G9_Ek8sjJ-JU0h4G",
       "title": "المحاضرة التاسعة نبات.pdf",
       "url": "https://drive.google.com/file/d/1MIdYCfWzH0zK-Y71G9_Ek8sjJ-JU0h4G/view",
@@ -4005,15 +4167,6 @@
       "modified": "Nov 7"
     },
     {
-      "id": "1vBno9KEvYMpcgALwue824KofQaL2MQWE",
-      "title": "المحاضرة الثالثة نبات(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1vBno9KEvYMpcgALwue824KofQaL2MQWE/view",
-      "course": "botany",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "1KNZ_T3J1lxz7daO4wNMXziI273Zs8iz_",
       "title": "المحاضرة الثامنة نبات.pdf",
       "url": "https://drive.google.com/file/d/1KNZ_T3J1lxz7daO4wNMXziI273Zs8iz_/view",
@@ -4028,15 +4181,6 @@
       "url": "https://drive.google.com/file/d/1jfK6DRF5uHl-RqgfAFb_PgzeyG5YjtIc/view",
       "course": "botany",
       "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
-      "id": "1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s",
-      "title": "المحاضرة الثانية نبات(تفريغ).pdf",
-      "url": "https://drive.google.com/file/d/1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s/view",
-      "course": "botany",
-      "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
     },
@@ -4185,6 +4329,33 @@
       "modified": "Oct 2"
     },
     {
+      "id": "1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB",
+      "title": "المحاضرة الأولى نبات(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1vBno9KEvYMpcgALwue824KofQaL2MQWE",
+      "title": "المحاضرة الثالثة نبات(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1vBno9KEvYMpcgALwue824KofQaL2MQWE/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s",
+      "title": "المحاضرة الثانية نبات(تفريغ).pdf",
+      "url": "https://drive.google.com/file/d/1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
       "id": "1tuG_QQCENgFRjIXZef0XYmLZ81zbb4Xr",
       "title": "المحاضره الأولي دكتور صبحي إعداد إسكندر .pdf",
       "url": "https://drive.google.com/file/d/1tuG_QQCENgFRjIXZef0XYmLZ81zbb4Xr/view",
@@ -4318,6 +4489,33 @@
       "component": "summaries",
       "format": "PDF",
       "modified": "Nov 7"
+    },
+    {
+      "id": "1m1pIFWbCrz9dobUYCChnGKGVtHUwFR-x",
+      "title": "نبات 1 ملخص ليلة الامتحان.pdf",
+      "url": "https://drive.google.com/file/d/1m1pIFWbCrz9dobUYCChnGKGVtHUwFR-x/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:34 pm"
+    },
+    {
+      "id": "1NQ6c0F0SGWkZnjsZMsyDZErZVdxL059W",
+      "title": "نبات 2 إجابات الشفوي.pdf",
+      "url": "https://drive.google.com/file/d/1NQ6c0F0SGWkZnjsZMsyDZErZVdxL059W/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:34 pm"
+    },
+    {
+      "id": "1dBDKzLKx1Bb-URPwmHXQ-1UrJ2xPWVwm",
+      "title": "نبات 3 نماذج امتحانات.pdf",
+      "url": "https://drive.google.com/file/d/1dBDKzLKx1Bb-URPwmHXQ-1UrJ2xPWVwm/view",
+      "course": "botany",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "12:34 pm"
     },
     {
       "id": "1txhKVOJaruSpJOz5e_-rhqUq--QOgLM2",
@@ -4617,6 +4815,24 @@
       "modified": "Dec 17"
     },
     {
+      "id": "1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV",
+      "title": "الانسجة 1+2(بوسترات).pdf",
+      "url": "https://drive.google.com/file/d/1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV/view",
+      "course": "zoology",
+      "component": "posters",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5",
+      "title": "العملي كامل.pdf",
+      "url": "https://drive.google.com/file/d/1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5/view",
+      "course": "zoology",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Dec 17"
+    },
+    {
       "id": "11jSwT6ctu-YYKGgGcVPDc2Ow0ELit2rr",
       "title": "المحاضرة الأولى 2027-2026.pdf",
       "url": "https://drive.google.com/file/d/11jSwT6ctu-YYKGgGcVPDc2Ow0ELit2rr/view",
@@ -4653,24 +4869,6 @@
       "modified": "Nov 2"
     },
     {
-      "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
-      "title": "المحاضرة الثامنة 2026-2027.pdf",
-      "url": "https://drive.google.com/file/d/1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 30"
-    },
-    {
-      "id": "1wbPJaABuGfTyjKoSZtTBCSuRSd12O4uC",
-      "title": "المحاضرة الثانية 2027-2026.pdf",
-      "url": "https://drive.google.com/file/d/1wbPJaABuGfTyjKoSZtTBCSuRSd12O4uC/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 2"
-    },
-    {
       "id": "1vcDZKfa_IdNTvcR6FElorTLgAcOjnj0h",
       "title": "المحاضرة الثانية.pdf",
       "url": "https://drive.google.com/file/d/1vcDZKfa_IdNTvcR6FElorTLgAcOjnj0h/view",
@@ -4678,33 +4876,6 @@
       "component": "lectures",
       "format": "PDF",
       "modified": "Oct 1"
-    },
-    {
-      "id": "1NmBDhoLv4NcuR0gjGX0PJuXCCZagrwKz",
-      "title": "المحاضرة الرابعة 2027-2026.pdf",
-      "url": "https://drive.google.com/file/d/1NmBDhoLv4NcuR0gjGX0PJuXCCZagrwKz/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 2"
-    },
-    {
-      "id": "1nd1HOQkLWzHX07Efn6KIBjAcjUYqfJAS",
-      "title": "المحاضرة السابعة 2026-2027.pdf",
-      "url": "https://drive.google.com/file/d/1nd1HOQkLWzHX07Efn6KIBjAcjUYqfJAS/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 30"
-    },
-    {
-      "id": "1Wk-kUQZbS8iacLo9SMQfLLoLqdrz8vLN",
-      "title": "المحاضرة السادسة 2026-2027.pdf",
-      "url": "https://drive.google.com/file/d/1Wk-kUQZbS8iacLo9SMQfLLoLqdrz8vLN/view",
-      "course": "zoology",
-      "component": "lectures",
-      "format": "PDF",
-      "modified": "Nov 7"
     },
     {
       "id": "1K0kRpZclCvRS0ujTWBBLA54NmBIm00Q9",
@@ -4779,15 +4950,6 @@
       "modified": "Sep 23"
     },
     {
-      "id": "1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV",
-      "title": "الانسجة 1+2(بوسترات).pdf",
-      "url": "https://drive.google.com/file/d/1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV/view",
-      "course": "zoology",
-      "component": "posters",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "1xyMlPbYM6igYoEryV_AaNvpPOayu06On",
       "title": "السكشن الاول -1.pdf",
       "url": "https://drive.google.com/file/d/1xyMlPbYM6igYoEryV_AaNvpPOayu06On/view",
@@ -4829,6 +4991,51 @@
       "url": "https://drive.google.com/file/d/1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq/view",
       "course": "zoology",
       "component": "posters",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
+      "title": "المحاضرة الثامنة 2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 30"
+    },
+    {
+      "id": "1wbPJaABuGfTyjKoSZtTBCSuRSd12O4uC",
+      "title": "المحاضرة الثانية 2027-2026.pdf",
+      "url": "https://drive.google.com/file/d/1wbPJaABuGfTyjKoSZtTBCSuRSd12O4uC/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 2"
+    },
+    {
+      "id": "1NmBDhoLv4NcuR0gjGX0PJuXCCZagrwKz",
+      "title": "المحاضرة الرابعة 2027-2026.pdf",
+      "url": "https://drive.google.com/file/d/1NmBDhoLv4NcuR0gjGX0PJuXCCZagrwKz/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 2"
+    },
+    {
+      "id": "1nd1HOQkLWzHX07Efn6KIBjAcjUYqfJAS",
+      "title": "المحاضرة السابعة 2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1nd1HOQkLWzHX07Efn6KIBjAcjUYqfJAS/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "Nov 30"
+    },
+    {
+      "id": "1Wk-kUQZbS8iacLo9SMQfLLoLqdrz8vLN",
+      "title": "المحاضرة السادسة 2026-2027.pdf",
+      "url": "https://drive.google.com/file/d/1Wk-kUQZbS8iacLo9SMQfLLoLqdrz8vLN/view",
+      "course": "zoology",
+      "component": "lectures",
       "format": "PDF",
       "modified": "Nov 7"
     },
@@ -4912,15 +5119,6 @@
       "component": "practical",
       "format": "PDF",
       "modified": "Nov 30"
-    },
-    {
-      "id": "1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5",
-      "title": "العملي كامل.pdf",
-      "url": "https://drive.google.com/file/d/1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5/view",
-      "course": "zoology",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Dec 17"
     },
     {
       "id": "1gHRYnl5Y9n5N5kSSJZkFiSQfr_4k5Xt7",
@@ -5391,15 +5589,6 @@
       "modified": "Nov 7"
     },
     {
-      "id": "1mNvhTVOYYVFGjE0953P5JnXRR6nRFA2z",
-      "title": "الفصل-7-الأسرة-الريفية.pdf",
-      "url": "https://drive.google.com/file/d/1mNvhTVOYYVFGjE0953P5JnXRR6nRFA2z/view",
-      "course": "rural",
-      "component": "summaries",
-      "format": "PDF",
-      "modified": "Nov 7"
-    },
-    {
       "id": "10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ",
       "title": "الفصل-8-التنمية-الريفية.pdf",
       "url": "https://drive.google.com/file/d/10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ/view",
@@ -5430,6 +5619,15 @@
       "id": "1k7B-20KvYss3HviXKONuC922tKBqgH-_",
       "title": "الفصل-1-علم-الاجتماع-الريفي.pdf",
       "url": "https://drive.google.com/file/d/1k7B-20KvYss3HviXKONuC922tKBqgH-_/view",
+      "course": "rural",
+      "component": "summaries",
+      "format": "PDF",
+      "modified": "Nov 7"
+    },
+    {
+      "id": "1mNvhTVOYYVFGjE0953P5JnXRR6nRFA2z",
+      "title": "الفصل-7-الأسرة-الريفية.pdf",
+      "url": "https://drive.google.com/file/d/1mNvhTVOYYVFGjE0953P5JnXRR6nRFA2z/view",
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
