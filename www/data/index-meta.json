@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "rawPerCourse": {
-    "chemistry": 57,
+    "chemistry": 58,
     "economics": 18,
     "homeeconomics": 21,
     "math": 1,
@@ -9,13 +9,13 @@
     "zoology": 89,
     "rural": 16
   },
-  "generatedAt": "2026-12-21T03:12:59.429Z",
+  "generatedAt": "2026-12-21T13:53:00.584Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 246,
+  "materialCount": 247,
   "perCourse": {
     "chemistry": {
-      "lectures": 19,
+      "lectures": 20,
       "practical": 9
     },
     "economics": {
@@ -43,7 +43,12 @@
       "practical": 1
     }
   },
-  "added": [],
+  "added": [
+    {
+      "id": "1636b5Cop-xrb2T0jU_UHw69R1dCW5a5t",
+      "title": "محاضرات الغازات الأربعة.pdf"
+    }
+  ],
   "removed": [],
   "guessedComponents": [
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 18,
-  "publishedAt": "2026-12-20T11:26:18.266Z",
+  "version": 19,
+  "publishedAt": "2026-12-21T13:53:00.652Z",
   "sourceObservedAt": "2026-12-21",
   "courses": [
     {
@@ -3427,6 +3427,15 @@
       "component": "summaries",
       "format": "PDF",
       "modified": "Dec 11"
+    },
+    {
+      "id": "1636b5Cop-xrb2T0jU_UHw69R1dCW5a5t",
+      "title": "محاضرات الغازات الأربعة.pdf",
+      "url": "https://drive.google.com/file/d/1636b5Cop-xrb2T0jU_UHw69R1dCW5a5t/view",
+      "course": "chemistry",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "3:10 am"
     },
     {
       "id": "1sqojejJVwJtXMc2ye7krnc1vv_2D-NNC",
