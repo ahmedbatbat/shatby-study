@@ -9,7 +9,7 @@
     "zoology": 89,
     "rural": 16
   },
-  "generatedAt": "2026-12-21T23:57:26.443Z",
+  "generatedAt": "2026-12-22T04:58:46.283Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
   "materialCount": 269,
@@ -43,96 +43,7 @@
       "practical": 1
     }
   },
-  "added": [
-    {
-      "id": "1lMthJMqWD5UFxCBGT9dF451yeBPbTMu_",
-      "title": "بنك_أسئلة_الكيمياء_صح_وخطأ-290befa2.pdf"
-    },
-    {
-      "id": "150GQ3xMUg7MCNrhQTGZSXG8IIhtVpNkQ",
-      "title": "بنك_أسئلة_الكيمياء_مقالي_واختيار_من_متعدد-a6be37cd.pdf"
-    },
-    {
-      "id": "1qmyglVTFKLViWBQZ7sCRc5vrhONsGIE8",
-      "title": "كيمياء 1 التركيب الذري.pdf"
-    },
-    {
-      "id": "1fuPGcRRUR9mlWfaoVednTW5l0wZVawA5",
-      "title": "كيمياء 2 الغازات.pdf"
-    },
-    {
-      "id": "16FjIwV_HjL7DXjZRj-OTLsMP8HThO2JD",
-      "title": "كيمياء 3 المحاليل والغرويات.pdf"
-    },
-    {
-      "id": "1SR8SJ3GobikZpQXwmMS6piy5B2H_gFhr",
-      "title": "كيمياء 4 إجابات الشفوي.pdf"
-    },
-    {
-      "id": "1nJ5V9YlHUWFnHQ8M1lxkqfWWGShjj4X3",
-      "title": "كيمياء_17101_المرجع_الشامل_شرح_12_محاضرة.pdf"
-    },
-    {
-      "id": "1ZkndXK1cSuqr-KT7vJSeO88L4rdWOb1o",
-      "title": "بنك_تدريبات_علم_الاقتصاد_العام.pdf"
-    },
-    {
-      "id": "1Nr9bY0aV5TjL8blD7PYZrGMrvV4twKUh",
-      "title": "ملخص اقتصاد عام . إعداد محمد نصر .pdf"
-    },
-    {
-      "id": "1n4nOPGDmMtvqp-CUaWr7u0jT1ncuB-v4",
-      "title": "ملخص_الاقتصاد_الكتاب_كامل.pdf"
-    },
-    {
-      "id": "1rWG_XoVcizs-a-mqf66L3Rqfc6YPPWFl",
-      "title": "ملخص_الاقتصاد_شامل_فصول_1-3.pdf"
-    },
-    {
-      "id": "1PZTnNd7UpsbNCNk3j6NgchUUJvIsQZFv",
-      "title": "ملخص_الفصل_1.pdf"
-    },
-    {
-      "id": "10UtISq3KYiIsUPIY54JEPEThLf43fHWa",
-      "title": "ملخص_الفصل_2.pdf"
-    },
-    {
-      "id": "182pnPxMfhhuueIJwB_GM_gIW9275Iv0y",
-      "title": "ملخص_الفصل_3.pdf"
-    },
-    {
-      "id": "1sjrIi7FYjWe56uo2BWoAAeO0ikPioit2",
-      "title": "ملخص_الفصل_4.pdf"
-    },
-    {
-      "id": "1Qqu6J8VBSJwEHTgrQDsMDB1RN-haFwzf",
-      "title": "ملخص_الفصل_5.pdf"
-    },
-    {
-      "id": "1DBUa9k7eNBvGhvgGfgcVnKwEaV_mXK1n",
-      "title": "ملخص_الفصل_6.pdf"
-    },
-    {
-      "id": "1cnNkIOvr878DVsj88e9EW0KxHWEIAEs1",
-      "title": "ملخص_علم_الاقتصاد_العام_مراجعة_سريعة.pdf"
-    },
-    {
-      "id": "1WmcsFn0i-UMAkP11roL8wvz8QfeMRmOa",
-      "title": "Lecture 8 اقتصاد عام.pdf"
-    },
-    {
-      "id": "1m1pIFWbCrz9dobUYCChnGKGVtHUwFR-x",
-      "title": "نبات 1 ملخص ليلة الامتحان.pdf"
-    },
-    {
-      "id": "1NQ6c0F0SGWkZnjsZMsyDZErZVdxL059W",
-      "title": "نبات 2 إجابات الشفوي.pdf"
-    },
-    {
-      "id": "1dBDKzLKx1Bb-URPwmHXQ-1UrJ2xPWVwm",
-      "title": "نبات 3 نماذج امتحانات.pdf"
-    }
-  ],
+  "added": [],
   "removed": [],
   "guessedComponents": [
     {
