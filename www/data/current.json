@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 20,
-  "publishedAt": "2026-12-21T23:57:26.507Z",
+  "version": 21,
+  "publishedAt": "2026-12-22T13:14:45.721Z",
   "sourceObservedAt": "2026-12-22",
   "courses": [
     {
@@ -3399,7 +3399,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:34 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "150GQ3xMUg7MCNrhQTGZSXG8IIhtVpNkQ",
@@ -3408,7 +3408,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:34 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2",
@@ -3453,7 +3453,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:33 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1fuPGcRRUR9mlWfaoVednTW5l0wZVawA5",
@@ -3462,7 +3462,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:33 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "16FjIwV_HjL7DXjZRj-OTLsMP8HThO2JD",
@@ -3471,7 +3471,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:33 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1SR8SJ3GobikZpQXwmMS6piy5B2H_gFhr",
@@ -3480,7 +3480,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:33 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1nJ5V9YlHUWFnHQ8M1lxkqfWWGShjj4X3",
@@ -3489,7 +3489,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:34 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1636b5Cop-xrb2T0jU_UHw69R1dCW5a5t",
@@ -3498,7 +3498,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "3:10 am"
+      "modified": "Dec 21"
     },
     {
       "id": "1sqojejJVwJtXMc2ye7krnc1vv_2D-NNC",
@@ -3723,7 +3723,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:39 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1Qhj3DIsSAMmMVhd5IPFWq0ESiUWBxLga",
@@ -3759,7 +3759,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:39 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1ZkndXK1cSuqr-KT7vJSeO88L4rdWOb1o",
@@ -3768,7 +3768,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:42 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1eVFvxCtwiDMybaLn87GVOdkjWvKmAWr1",
@@ -3813,7 +3813,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:03 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1n4nOPGDmMtvqp-CUaWr7u0jT1ncuB-v4",
@@ -3822,7 +3822,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1rWG_XoVcizs-a-mqf66L3Rqfc6YPPWFl",
@@ -3831,7 +3831,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1PZTnNd7UpsbNCNk3j6NgchUUJvIsQZFv",
@@ -3840,7 +3840,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "10UtISq3KYiIsUPIY54JEPEThLf43fHWa",
@@ -3849,7 +3849,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "182pnPxMfhhuueIJwB_GM_gIW9275Iv0y",
@@ -3858,7 +3858,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1sjrIi7FYjWe56uo2BWoAAeO0ikPioit2",
@@ -3867,7 +3867,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1Qqu6J8VBSJwEHTgrQDsMDB1RN-haFwzf",
@@ -3876,7 +3876,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1DBUa9k7eNBvGhvgGfgcVnKwEaV_mXK1n",
@@ -3885,7 +3885,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:21 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1cnNkIOvr878DVsj88e9EW0KxHWEIAEs1",
@@ -3894,7 +3894,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:42 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1E0jSsNP9gWyVgN2_uacatZ2xZi24MbDF",
@@ -3921,7 +3921,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "2:03 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1hES9wJmC60FcZp-1Wbd8UWuHmmcExVu8",
@@ -4497,7 +4497,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:34 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1NQ6c0F0SGWkZnjsZMsyDZErZVdxL059W",
@@ -4506,7 +4506,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:34 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1dBDKzLKx1Bb-URPwmHXQ-1UrJ2xPWVwm",
@@ -4515,7 +4515,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "12:34 pm"
+      "modified": "Dec 21"
     },
     {
       "id": "1txhKVOJaruSpJOz5e_-rhqUq--QOgLM2",
