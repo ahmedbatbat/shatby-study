@@ -3,13 +3,13 @@
   "rawPerCourse": {
     "chemistry": 67,
     "economics": 30,
-    "homeeconomics": 21,
+    "homeeconomics": 22,
     "math": 1,
     "botany": 86,
     "zoology": 89,
     "rural": 16
   },
-  "generatedAt": "2026-12-24T12:59:40.376Z",
+  "generatedAt": "2026-12-24T22:23:27.828Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
   "materialCount": 269,
@@ -43,8 +43,18 @@
       "practical": 1
     }
   },
-  "added": [],
-  "removed": [],
+  "added": [
+    {
+      "id": "1Se76NShUBSUXugkriLVklATIEOyi8mNQ",
+      "title": "إدارة شئون الأسرة.pdf"
+    }
+  ],
+  "removed": [
+    {
+      "id": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi",
+      "title": "إدارة شئون الأسرة.pdf"
+    }
+  ],
   "guessedComponents": [
     {
       "id": "1prFOtxetKv7N6dxbYzMzjWbeApyXHbRj",
@@ -67,6 +77,11 @@
       "id": "1Mje3BNmHljy3JGGPmTTg2HcqMqnhh2DB",
       "name": "بنك_أسئلة_الكيمياء_مقالي_واختيار_من_متعدد-a6be37cd.pdf",
       "kept": "150GQ3xMUg7MCNrhQTGZSXG8IIhtVpNkQ"
+    },
+    {
+      "id": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi",
+      "name": "إدارة شئون الأسرة.pdf",
+      "kept": "1Se76NShUBSUXugkriLVklATIEOyi8mNQ"
     },
     {
       "id": "10_TXypZHvXk1YmiQJfAuuD74kkNKW6Pg",
@@ -176,7 +191,7 @@
     {
       "id": "1n6kofUiaIj9n4pjyyEvK99tvHsjX-C6o",
       "name": "إدارة شئون الأسرة.pdf",
-      "kept": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi"
+      "kept": "1Se76NShUBSUXugkriLVklATIEOyi8mNQ"
     },
     {
       "id": "1vDJHuwmb6qwWOyBTXESdGg2qH9UzHBFl",
