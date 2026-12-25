@@ -9,7 +9,7 @@
     "zoology": 89,
     "rural": 16
   },
-  "generatedAt": "2026-12-24T22:23:27.828Z",
+  "generatedAt": "2026-12-25T03:56:08.152Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
   "materialCount": 269,
@@ -43,18 +43,8 @@
       "practical": 1
     }
   },
-  "added": [
-    {
-      "id": "1Se76NShUBSUXugkriLVklATIEOyi8mNQ",
-      "title": "إدارة شئون الأسرة.pdf"
-    }
-  ],
-  "removed": [
-    {
-      "id": "1FOf_hWDSlgFaj1FkNJB4XPNlDokIZ8yi",
-      "title": "إدارة شئون الأسرة.pdf"
-    }
-  ],
+  "added": [],
+  "removed": [],
   "guessedComponents": [
     {
       "id": "1prFOtxetKv7N6dxbYzMzjWbeApyXHbRj",
