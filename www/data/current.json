@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 23,
-  "publishedAt": "2026-12-25T12:52:39.457Z",
+  "version": 24,
+  "publishedAt": "2027-01-01T14:14:05.371Z",
   "sourceObservedAt": "2027-01-01",
   "courses": [
     {
@@ -3246,7 +3246,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "1YktQubcBhUzrdG3aXNpap7_JgTe3MeT3",
@@ -3255,7 +3255,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "1VRXEkfF2WAlg2xcKlv65_FP7XqsAgYxk",
@@ -3264,7 +3264,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PPTX",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1kJAZkFFTU-bc4zXsFu7bseqOxqGvM7sD",
@@ -3273,7 +3273,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PPTX",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1muM0LBwWOPRqFkUJg55rqhfzXAReh6p0",
@@ -3282,7 +3282,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PPT",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1i6wopiddWWUJxRq56csoErpw65G9qlBd",
@@ -3291,7 +3291,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PPT",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1xJfjN91KtV6rbfqvtde3krvjq6FnvDQs",
@@ -3300,7 +3300,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1kPkY17daj4HOYB_8j1AdG7v2PZ5iYWVZ",
@@ -3309,7 +3309,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1JbOj_w5qMwfsfF-1uc8bEKARiR6BtODT",
@@ -3318,7 +3318,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "15Pk8JYOD7FhMGYuuRgYVrV4uaO4N907k",
@@ -3327,7 +3327,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1jPSgtWIjwMr0uDGkYzmYEoBEFf13FSt7",
@@ -3336,7 +3336,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1KXhp7vB4CZ1MGpp7S4WiHn7nV4Yro2lz",
@@ -3345,7 +3345,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1_xaNGSqyA1D47rWQoWwc1ChrfysP_siy",
@@ -3354,7 +3354,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1s-Ow85mYLM0Jny3VSFS7I9HHRm_6CvKt",
@@ -3363,7 +3363,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 18"
+      "modified": "12/18/26"
     },
     {
       "id": "1L91P28w2yKNcN91LiE2-R1zFhJdem7Mx",
@@ -3372,7 +3372,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 13"
+      "modified": "11/13/26"
     },
     {
       "id": "17zlyBEGATMeNot8u_L0gHD-UI4hAyT2p",
@@ -3381,7 +3381,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "FILE",
-      "modified": "Dec 18"
+      "modified": "12/18/26"
     },
     {
       "id": "1eAjgwPGUWp2t9bKULKPXVyG9PtRT93ca",
@@ -3390,7 +3390,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1lMthJMqWD5UFxCBGT9dF451yeBPbTMu_",
@@ -3399,7 +3399,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "150GQ3xMUg7MCNrhQTGZSXG8IIhtVpNkQ",
@@ -3408,7 +3408,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1rdckDitca3ZDdkGqtTyIw4rhsCM4h7O2",
@@ -3417,7 +3417,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 11"
+      "modified": "12/11/26"
     },
     {
       "id": "180uy7LSSobEDZNuHUJ4zeTmXkoEjbIlE",
@@ -3426,7 +3426,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 11"
+      "modified": "12/11/26"
     },
     {
       "id": "1pC-2cignmPlqrVLYKH9LshGhnnu1qyla",
@@ -3435,7 +3435,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 11"
+      "modified": "12/11/26"
     },
     {
       "id": "1vFyWVomJwOgb6yR37qHSgRpgQ3VjfqPq",
@@ -3444,7 +3444,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 11"
+      "modified": "12/11/26"
     },
     {
       "id": "1qmyglVTFKLViWBQZ7sCRc5vrhONsGIE8",
@@ -3453,7 +3453,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1fuPGcRRUR9mlWfaoVednTW5l0wZVawA5",
@@ -3462,7 +3462,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "16FjIwV_HjL7DXjZRj-OTLsMP8HThO2JD",
@@ -3471,7 +3471,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1SR8SJ3GobikZpQXwmMS6piy5B2H_gFhr",
@@ -3480,7 +3480,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1nJ5V9YlHUWFnHQ8M1lxkqfWWGShjj4X3",
@@ -3489,7 +3489,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1636b5Cop-xrb2T0jU_UHw69R1dCW5a5t",
@@ -3498,7 +3498,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1sqojejJVwJtXMc2ye7krnc1vv_2D-NNC",
@@ -3507,7 +3507,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1ORte4Zndu8lKV_2c87UwUebyG2iuYqqE",
@@ -3516,7 +3516,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1OholGhb2ghFxBSIcFgkRO2jNRDVF3a94",
@@ -3525,7 +3525,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 8"
+      "modified": "11/8/26"
     },
     {
       "id": "198e5aTNKHFdneVj7QiJM8wnuez4kzMmw",
@@ -3534,7 +3534,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1WjU_TztD9QYpdngYHldWizdACjx_ZWRf",
@@ -3543,7 +3543,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 15"
+      "modified": "12/15/26"
     },
     {
       "id": "1mMa4tCgB8nGkWCFzUXIn5-W4faE_8K5e",
@@ -3552,7 +3552,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 5"
+      "modified": "12/5/26"
     },
     {
       "id": "1LeyGrTRAPjVDJo-DsqHLuSWi0fFOQXl3",
@@ -3561,7 +3561,7 @@
       "course": "chemistry",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 15"
+      "modified": "12/15/26"
     },
     {
       "id": "15nLdqfgcXB3X5w983geBb6YgUDbUKNjo",
@@ -3570,7 +3570,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOCX",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1V5sPWD_zYA6T_BDmeaeJ3TAXc-4P1gmK",
@@ -3579,7 +3579,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOCX",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1uugCrMURsFzqHBUoARrgy_uDX4Qp6WdK",
@@ -3588,7 +3588,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOC",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1ocoMsKH8s2KaM7SxZ4lm040yLHybfir0",
@@ -3597,7 +3597,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOC",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1wT06_cm6HF_r_nxh8AgyyE01AskwIZWa",
@@ -3606,7 +3606,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOC",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1_-mZddunubbxslkLGv5ZNUqZ-_KbJ_e5",
@@ -3615,7 +3615,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOC",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1nwZ7_zq2ayjQxBlvxLEt2XmeCBBBZwLv",
@@ -3624,7 +3624,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOC",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1buZk--JrWl8XtJ-XEPSoSVtE_Focv5Xq",
@@ -3633,7 +3633,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "DOC",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1jV3_sWmfqeu5n-DLN7GUCwd475qAeeAk",
@@ -3642,7 +3642,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1BnjHK8w_nn7doxTa31JVmQNmPoBgKjZ8",
@@ -3651,7 +3651,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1lpIXio6eQEw8FhmgNPlWVzF3l6cGvwNO",
@@ -3660,7 +3660,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1uWXJXe-HXPn50zHlWZM3lK8YTh9tqZ8f",
@@ -3669,7 +3669,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1jHxCSaksBQE8r_ZF0inYFqseqGOr5-3T",
@@ -3678,7 +3678,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1IcRjCSgDUzRQqwlY5-kKP03JRHX5DNlC",
@@ -3687,7 +3687,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1wqHMORmom7ZWzbYpFIPaEtjLP00V0L_7",
@@ -3696,7 +3696,7 @@
       "course": "chemistry",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "10n0WZdvbLUu-g2ohShgPurvVV5iWcjFD",
@@ -3705,7 +3705,7 @@
       "course": "chemistry",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1prFOtxetKv7N6dxbYzMzjWbeApyXHbRj",
@@ -3714,7 +3714,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1jEuR5F44swuZTu1QXfE3o8AKq_u8TofX",
@@ -3723,7 +3723,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1Qhj3DIsSAMmMVhd5IPFWq0ESiUWBxLga",
@@ -3732,7 +3732,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1tWK5Up2kJOnuA-n0uVFIt53UaOtVx9uf",
@@ -3741,7 +3741,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1JwOqVJuJSn-sakNT05MLoUEyzpsNt_X6",
@@ -3750,7 +3750,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "FILE",
-      "modified": "Oct 13"
+      "modified": "10/13/26"
     },
     {
       "id": "1Mub2ymBa7IYwLb81JwDG6ezdQorzyG36",
@@ -3759,7 +3759,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1ZkndXK1cSuqr-KT7vJSeO88L4rdWOb1o",
@@ -3768,7 +3768,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1eVFvxCtwiDMybaLn87GVOdkjWvKmAWr1",
@@ -3777,7 +3777,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "DOCX",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1g9Il4scFWeFxSYVSWSDtj7iCY_b-5BLo",
@@ -3786,7 +3786,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "DOCX",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1UtThL4zT1XGOMS0p8Nl4kasrxhs361zl",
@@ -3795,7 +3795,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 10"
+      "modified": "12/10/26"
     },
     {
       "id": "19NvF0wpZyzuA9oCMbPQA9EkrFXcnSkj9",
@@ -3804,7 +3804,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1Nr9bY0aV5TjL8blD7PYZrGMrvV4twKUh",
@@ -3813,7 +3813,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1n4nOPGDmMtvqp-CUaWr7u0jT1ncuB-v4",
@@ -3822,7 +3822,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1rWG_XoVcizs-a-mqf66L3Rqfc6YPPWFl",
@@ -3831,7 +3831,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1PZTnNd7UpsbNCNk3j6NgchUUJvIsQZFv",
@@ -3840,7 +3840,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "10UtISq3KYiIsUPIY54JEPEThLf43fHWa",
@@ -3849,7 +3849,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "182pnPxMfhhuueIJwB_GM_gIW9275Iv0y",
@@ -3858,7 +3858,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1sjrIi7FYjWe56uo2BWoAAeO0ikPioit2",
@@ -3867,7 +3867,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1Qqu6J8VBSJwEHTgrQDsMDB1RN-haFwzf",
@@ -3876,7 +3876,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1DBUa9k7eNBvGhvgGfgcVnKwEaV_mXK1n",
@@ -3885,7 +3885,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1cnNkIOvr878DVsj88e9EW0KxHWEIAEs1",
@@ -3894,7 +3894,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1E0jSsNP9gWyVgN2_uacatZ2xZi24MbDF",
@@ -3903,7 +3903,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "16_JLyTHPxm4ND6h6WXP9WisgcjUmGFRq",
@@ -3912,7 +3912,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 9"
+      "modified": "11/9/26"
     },
     {
       "id": "1WmcsFn0i-UMAkP11roL8wvz8QfeMRmOa",
@@ -3921,7 +3921,7 @@
       "course": "economics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1hES9wJmC60FcZp-1Wbd8UWuHmmcExVu8",
@@ -3930,7 +3930,7 @@
       "course": "economics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 28"
+      "modified": "11/28/26"
     },
     {
       "id": "1z8pxat-dVKgQYdv474hBVH5n26n0ALC2",
@@ -3939,7 +3939,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1Se76NShUBSUXugkriLVklATIEOyi8mNQ",
@@ -3948,7 +3948,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 24"
+      "modified": "12/24/26"
     },
     {
       "id": "10j0qCXoZ5waLtpV6aLJM0zufRk0flOwp",
@@ -3957,7 +3957,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 10"
+      "modified": "12/10/26"
     },
     {
       "id": "1q28kUM35010qvPAUg-ongSs_88Ewuq8J",
@@ -3966,7 +3966,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "18l6pDaNZGe24KKF5sysj8upOAS8yymQh",
@@ -3975,7 +3975,7 @@
       "course": "homeeconomics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1Vf2KSNOm2sXVqRXmOdBGd8ZdcJx-eXz4",
@@ -3984,7 +3984,7 @@
       "course": "homeeconomics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1RQlRvXOMwDLu6toWsouxc557jYtbnLi1",
@@ -3993,7 +3993,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1xP8fGtY_Oz8CY_XnWNZvN_1VJVEKfJBO",
@@ -4002,7 +4002,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1soL09hmJcT34IF3H0sIWuw1LkpI2UJQl",
@@ -4011,7 +4011,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1Io61XhxysHFnxnemFaezcbyNEPG9GNNA",
@@ -4020,7 +4020,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 16"
+      "modified": "11/16/26"
     },
     {
       "id": "1Q_2ErJsIp59BMFEuYUyW4nH1VzS1sSih",
@@ -4029,7 +4029,7 @@
       "course": "homeeconomics",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 10"
+      "modified": "12/10/26"
     },
     {
       "id": "16Yj-9Myezvykp5qLwuCUzFA1_pn_LzDN",
@@ -4038,7 +4038,7 @@
       "course": "homeeconomics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "10j8-kQdq9q2x8sApNT4bGFCaJT0Dr4kB",
@@ -4047,7 +4047,7 @@
       "course": "homeeconomics",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1QfOCtZ8LiP4i9cVpGpNAcVL25avnR67H",
@@ -4056,7 +4056,7 @@
       "course": "homeeconomics",
       "component": "summaries",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1QfaWimsj4gqpmGaak34jDCrFYd72IKYI",
@@ -4065,7 +4065,7 @@
       "course": "homeeconomics",
       "component": "summaries",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1xdTuK233Nj5p8Bfmx01CZIiU6AdH2HzV",
@@ -4074,7 +4074,7 @@
       "course": "homeeconomics",
       "component": "summaries",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1VE4N0InV-4J4pnVT6voSpNr_hfwS-S0w",
@@ -4083,7 +4083,7 @@
       "course": "math",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 2"
+      "modified": "10/2/26"
     },
     {
       "id": "1mOQUCxhVCc88jVFhW11sHOgrkIcVgsqn",
@@ -4092,7 +4092,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 13"
+      "modified": "10/13/26"
     },
     {
       "id": "1hfk1k7CBaatcKmbPEVTMDIdcFpN009I3",
@@ -4101,7 +4101,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 11"
+      "modified": "11/11/26"
     },
     {
       "id": "1tGNxFrLsGcFxUKfuDJV-rsAjh5YgaV1h",
@@ -4110,7 +4110,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1uDuHACTlHjCyvEHAtoOIiwV7lnjpW4kY",
@@ -4119,7 +4119,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1FG-ShoTUofrGZ4ziBONTLo4KQdRoWloD",
@@ -4128,7 +4128,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1gjO1yQTdzFbojqt_ochAXj_caXMVpjbj",
@@ -4137,7 +4137,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 2"
+      "modified": "10/2/26"
     },
     {
       "id": "1JZEV2IeCHBeEQjuK8QCsDj9aVgzB1frE",
@@ -4146,7 +4146,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1MIdYCfWzH0zK-Y71G9_Ek8sjJ-JU0h4G",
@@ -4155,7 +4155,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1Gv6rYONPnP1PrIiqjsUUsaK7Dma4fkXr",
@@ -4164,7 +4164,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1KNZ_T3J1lxz7daO4wNMXziI273Zs8iz_",
@@ -4173,7 +4173,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1jfK6DRF5uHl-RqgfAFb_PgzeyG5YjtIc",
@@ -4182,7 +4182,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1rSutd9dS4QO9p9dqudEzYhBhSwT6xbE_",
@@ -4191,7 +4191,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1uXqoJgpCfjfEHTTGxJNJzt5Qb65WlhXZ",
@@ -4200,7 +4200,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1QCG--zbJc1DsYKwCK7O1-iSCiyRpFng6",
@@ -4209,7 +4209,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1QRqAJVHBZ0KNkavFAM3udunydFodm8R7",
@@ -4218,7 +4218,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1ZEHKEA3OzLL-HLHq34NXo7p5Py7irI_3",
@@ -4227,7 +4227,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "1Rc9GsAEukrF-5fCVNAc-n1CzBOVnMeFn",
@@ -4236,7 +4236,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 13"
+      "modified": "10/13/26"
     },
     {
       "id": "1R7kecMxN9jxOR-pdaTX5kqXOGctWCaRD",
@@ -4245,7 +4245,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 23"
+      "modified": "10/23/26"
     },
     {
       "id": "18C9REiDoh1jDz650uQBVQ6luit8fsk8B",
@@ -4254,7 +4254,7 @@
       "course": "botany",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 2"
+      "modified": "10/2/26"
     },
     {
       "id": "1-Am1OKt5BCvrzdHKcyJFWXkmF9qejTPu",
@@ -4263,7 +4263,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 23"
+      "modified": "10/23/26"
     },
     {
       "id": "1vT8DD2WAd84K2TLrcpSz73w4uA8Hi7h_",
@@ -4272,7 +4272,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 6"
+      "modified": "10/6/26"
     },
     {
       "id": "1x3D4KTUMsBRvakkZddmNGcCbWI8zhE1b",
@@ -4281,7 +4281,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "195HM_RmQvoVp4AaCEK9KFCT-l7IQYs0V",
@@ -4290,7 +4290,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1_BGJZciR7O4ewtRcfWe5kcxC5L1LhHvi",
@@ -4299,7 +4299,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1S19cPCaneYxgzQNnIl_2YjkyFUSu06ef",
@@ -4308,7 +4308,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 19"
+      "modified": "12/19/26"
     },
     {
       "id": "1baSAYTWV_F5OzsXfM3W5nBWMltPnJX7S",
@@ -4317,7 +4317,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Sep 20"
+      "modified": "9/20/26"
     },
     {
       "id": "1uWUERtpsS-DkQavA5hpjivmyuYJQcHP_",
@@ -4326,7 +4326,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 2"
+      "modified": "10/2/26"
     },
     {
       "id": "1TbBcl29nP5SnKS-GUiv_1O-9dwNJEcSB",
@@ -4335,7 +4335,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1vBno9KEvYMpcgALwue824KofQaL2MQWE",
@@ -4344,7 +4344,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1FvYmnkr2vRu32S7z51_WGxZJidgHEL5s",
@@ -4353,7 +4353,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1tuG_QQCENgFRjIXZef0XYmLZ81zbb4Xr",
@@ -4362,7 +4362,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "11i912gytX0uFEvyGLI4NDH-2bfRY_OFE",
@@ -4371,7 +4371,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1_8Fhzvo_I4HI6mhNbZCyPARQbd9mXSry",
@@ -4380,7 +4380,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1y5wc0AWOrW4wZmTUz6MNgslsvyyJ3Rap",
@@ -4389,7 +4389,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "15fsaJmif47w5F_2vDynW12P9ErJEpjqx",
@@ -4398,7 +4398,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1skJlYVwWsdR8-tEQ7kPbmF-Ikh8hO03V",
@@ -4407,7 +4407,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 2"
+      "modified": "10/2/26"
     },
     {
       "id": "1YinOmnZabF5qolNXcdLLA-QHgdKNrO-v",
@@ -4416,7 +4416,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 9"
+      "modified": "11/9/26"
     },
     {
       "id": "14sXEvvTvQk-f7RXDvjutjs03vw8cHvpI",
@@ -4425,7 +4425,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1cKxCMTcNW0lM565AbeT1o0vc6wDshzXl",
@@ -4434,7 +4434,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "1OVUpCcimsvz403URVTEAmgy3I-RCLGCP",
@@ -4443,7 +4443,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 21"
+      "modified": "11/21/26"
     },
     {
       "id": "1fWyHoCKX7tu2oVnFu_0NAHJ-ewQ0bq5G",
@@ -4452,7 +4452,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1jjSdQLr_lNCl3QfiKt2z94AoflBVW5kF",
@@ -4461,7 +4461,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1dwadhGwxMVHW1NMJpc0tixX2Na5xb0ku",
@@ -4470,7 +4470,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1wJIndJhqv6fZj-f3BMHRt36dKwL4wrWD",
@@ -4479,7 +4479,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1ySxl1WmPfDXMoXR__E88Df1ReW1z6Kz0",
@@ -4488,7 +4488,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1m1pIFWbCrz9dobUYCChnGKGVtHUwFR-x",
@@ -4497,7 +4497,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1NQ6c0F0SGWkZnjsZMsyDZErZVdxL059W",
@@ -4506,7 +4506,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1dBDKzLKx1Bb-URPwmHXQ-1UrJ2xPWVwm",
@@ -4515,7 +4515,7 @@
       "course": "botany",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 21"
+      "modified": "12/21/26"
     },
     {
       "id": "1txhKVOJaruSpJOz5e_-rhqUq--QOgLM2",
@@ -4524,7 +4524,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 23"
+      "modified": "10/23/26"
     },
     {
       "id": "14tc6ZhEw3tRLjq9nyJG37FLwvj9PKypn",
@@ -4533,7 +4533,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Sep 23"
+      "modified": "9/23/26"
     },
     {
       "id": "1DtEDA-4SL4DFGwe-IjtpNbNsISNidwNW",
@@ -4542,7 +4542,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1_VuTXmfveXEMfv-IY4Qt4bTvry0-2Cmj",
@@ -4551,7 +4551,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1guTIeUAOZLQQT5jRsMv7asUiLfml7vii",
@@ -4560,7 +4560,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "10Z1a_IYWYdt7qonB0zOspRrElhgvezlu",
@@ -4569,7 +4569,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "14L-IluCk148DO6_UuSEe3FbXQ2agEHgQ",
@@ -4578,7 +4578,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1ooc9_j05RUghDTAzhbmt_iCToc_VgsFu",
@@ -4587,7 +4587,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1_OAopmx1sDY3CiZLLVlIYHqri4rjNrdm",
@@ -4596,7 +4596,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "10jOpHtn4SHz0Rwe8IqUI9flInpxI3lZw",
@@ -4605,7 +4605,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1RAfspuaBAKAe0FRf9AIcjtlQ9i4sEC1r",
@@ -4614,7 +4614,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1q4AaPPnX6ZBd6-4IMdTeyBvqHIIE-ime",
@@ -4623,7 +4623,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1LnHH-StuiZN-FVswBqZvD9MupPL23Gev",
@@ -4632,7 +4632,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1Ooh3cy5BOUuW9NjurEjnE6GZcjh9IIjj",
@@ -4641,7 +4641,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1qwp1w9i90xtdzHKs6s-VLfTe_OpB-pA7",
@@ -4650,7 +4650,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1jlEC_Xs1uEAyl0fSGfucP1oKd6AMQXVl",
@@ -4659,7 +4659,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1Xizy-rwa4NdPx9JFwjwkAq3YNBsZmt0V",
@@ -4668,7 +4668,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "14aq6d3ItglwixJ8HNdA0wkSgqtBEC1UH",
@@ -4677,7 +4677,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1Mm7TaPLnq_YVc3b1rZe4PYaTzTVwKafZ",
@@ -4686,7 +4686,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1PfLxM8JZgPCjS0G781GNxKOzBUI4YhUM",
@@ -4695,7 +4695,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1N_n_1POKiPtsckXEiz7XDhtZvR7z6jWR",
@@ -4704,7 +4704,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "19lh4j6VvtK7hsNUEZApf4RO5zeCyP2ak",
@@ -4713,7 +4713,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1q40Rr5A4RfzZ3zduMYEyTC11ZEnp01P3",
@@ -4722,7 +4722,7 @@
       "course": "botany",
       "component": "practical",
       "format": "JPG",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1uvDkhfuD8urAKJ-tHQa9U4jjQwLnqYYG",
@@ -4731,7 +4731,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1-EkprBNvxGEMw_5ezF2398O4ZKUaJRpB",
@@ -4740,7 +4740,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "102pQwuBriXxDEBbK6lXeOGGkii9zTMCa",
@@ -4749,7 +4749,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1hl3e_LNYt1Ydl_2eL4R2k6iXoDdMA_oi",
@@ -4758,7 +4758,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 7"
+      "modified": "10/7/26"
     },
     {
       "id": "13wgFuubW3O_CgIz_SzrW9CgsJiM-8rAm",
@@ -4767,7 +4767,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "16H5vcMeA0KIVwL10as093LQ_IfCWr8Yp",
@@ -4776,7 +4776,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 19"
+      "modified": "12/19/26"
     },
     {
       "id": "1NgmH10O3XRM_iSR2MN1rG1TGMv1RL0r7",
@@ -4785,7 +4785,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1t8KSIyfbbsQ_UFP3L_YLs69L3X7Vk3oe",
@@ -4794,7 +4794,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1RErYkMDDxb5fW37YGMVqLBv50g__nDzE",
@@ -4803,7 +4803,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 6"
+      "modified": "12/6/26"
     },
     {
       "id": "1ynySUJv-vcPkswAcOuu2pDowhISKwzAS",
@@ -4812,7 +4812,7 @@
       "course": "botany",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1wFDnQgRQsDToVyhdiZN3NgFTVk2yz3kV",
@@ -4821,7 +4821,7 @@
       "course": "zoology",
       "component": "posters",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5",
@@ -4830,7 +4830,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "11jSwT6ctu-YYKGgGcVPDc2Ow0ELit2rr",
@@ -4839,7 +4839,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1LI-TPVVxVzQfDAOSBV_H7Sb12gz1e4rI",
@@ -4848,7 +4848,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Sep 27"
+      "modified": "9/27/26"
     },
     {
       "id": "1xH6dIde37_wCnvPI8mSSkcaZJfwaTUrI",
@@ -4857,7 +4857,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1w7ZCbNx2R5l8iv3NgZ8S1mgp-agqcfJK",
@@ -4866,7 +4866,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1vcDZKfa_IdNTvcR6FElorTLgAcOjnj0h",
@@ -4875,7 +4875,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 1"
+      "modified": "10/1/26"
     },
     {
       "id": "1K0kRpZclCvRS0ujTWBBLA54NmBIm00Q9",
@@ -4884,7 +4884,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Oct 23"
+      "modified": "10/23/26"
     },
     {
       "id": "1lqciZhgWETvhKPUasQZUjbV7r5oqqWVT",
@@ -4893,7 +4893,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1m3VqaYFOn6qnXLTqLz5Ci-V7jV1LynJx",
@@ -4902,7 +4902,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1YzpMqztROwSnuPOMQb6Dvru8RxgTyks3",
@@ -4911,7 +4911,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1L2YALjEfhREwoBmig9_33w5q4GTpm467",
@@ -4920,7 +4920,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "1HpD2WVX1UVJXaCMsIU4cYXZmV7qhJ-N5",
@@ -4929,7 +4929,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "1Zex4Yr1awrCtzAIxkXcM9jtEt8nldVnl",
@@ -4938,7 +4938,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 11"
+      "modified": "11/11/26"
     },
     {
       "id": "1FKnADk7C-q98_kFAXydc04wJFhPXbl1F",
@@ -4947,7 +4947,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Sep 23"
+      "modified": "9/23/26"
     },
     {
       "id": "1xyMlPbYM6igYoEryV_AaNvpPOayu06On",
@@ -4956,7 +4956,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Sep 23"
+      "modified": "9/23/26"
     },
     {
       "id": "1YfJb2fSzVpgYRB_bqQTfciyZ0A-bz3Ed",
@@ -4965,7 +4965,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1cPWkF62RUf_4ECx693EOnty90SNsjRg5",
@@ -4974,7 +4974,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1h-hmgt7UJs_3B21J3Awx9B2KWLgFbBl6",
@@ -4983,7 +4983,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1MBAHLP3k5TCNiPDHUU9oXasfy_Xd6aIq",
@@ -4992,7 +4992,7 @@
       "course": "zoology",
       "component": "posters",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1tQR1Wqk5ZoBaOhgtdsL48Ygg-3qCqjNG",
@@ -5001,7 +5001,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1wbPJaABuGfTyjKoSZtTBCSuRSd12O4uC",
@@ -5010,7 +5010,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1NmBDhoLv4NcuR0gjGX0PJuXCCZagrwKz",
@@ -5019,7 +5019,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1nd1HOQkLWzHX07Efn6KIBjAcjUYqfJAS",
@@ -5028,7 +5028,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1Wk-kUQZbS8iacLo9SMQfLLoLqdrz8vLN",
@@ -5037,7 +5037,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1QDDP6FArY9Gl2OPYhO3hs4iJacRu8Le6",
@@ -5046,7 +5046,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1XL8MJu5dvQseYsqmCF3rGfMll1yzeaI1",
@@ -5055,7 +5055,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1PSo9sN3jfoeCGBmk9Vn1KX1uqKAHK_2Z",
@@ -5064,7 +5064,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 18"
+      "modified": "12/18/26"
     },
     {
       "id": "1pa-_XkaXQwthyWf6_Z96n4tVeCMLxHq_",
@@ -5073,7 +5073,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 10"
+      "modified": "12/10/26"
     },
     {
       "id": "1e_1MbRWVRE3AW2dmEmDRdnaXcx26gy1o",
@@ -5082,7 +5082,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "17zohBkXSGQ_hfOCkDJlFrEp4Cfd0I3WF",
@@ -5091,7 +5091,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 9"
+      "modified": "11/9/26"
     },
     {
       "id": "1KcSpprnegsDuyTrzZo6x9qVsTEFeZHyY",
@@ -5100,7 +5100,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 10"
+      "modified": "12/10/26"
     },
     {
       "id": "1DWVvhGzSWQPF_QTUlhsAHXWlLfriGzLy",
@@ -5109,7 +5109,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PPTX",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1XSMTJMWB03RiqPtD2iu6wSow7nwG-fDz",
@@ -5118,7 +5118,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 30"
+      "modified": "11/30/26"
     },
     {
       "id": "1gHRYnl5Y9n5N5kSSJZkFiSQfr_4k5Xt7",
@@ -5127,7 +5127,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1b4n-JpM8Qwii-PXXi9W2lDkXXZKngUKH",
@@ -5136,7 +5136,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1JryD8dZzcH5eSKeSIapF-vuPeC8HhlNw",
@@ -5145,7 +5145,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1fY4vUw_HigFef3pbAj_69LMWNlr6csk6",
@@ -5154,7 +5154,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1ciXA8ORfB2jhTMCDvS3T8pzQdJxHCExm",
@@ -5163,7 +5163,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1e2KynurHoNlXrYl6PIaFm4SHklLoP3f-",
@@ -5172,7 +5172,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1a2zFAATwDVjG8Oz1lKhPUyr2sOiOTDkT",
@@ -5181,7 +5181,7 @@
       "course": "zoology",
       "component": "posters",
       "format": "PDF",
-      "modified": "Nov 26"
+      "modified": "11/26/26"
     },
     {
       "id": "1CnrXfo0guf0E_ZBvnlqdXG81huTze7PI",
@@ -5190,7 +5190,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1sZIipm--oBFUdg2J4Y5eFtk38OeFnEcd",
@@ -5199,7 +5199,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1EYx3Sn06CH2yPcoGWDiAG5AC6o-ziKQI",
@@ -5208,7 +5208,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1G0IsBmgWfYkOlIfm4tq46DX8bpMuwZWP",
@@ -5217,7 +5217,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1VOFm9S6DGLDQp62-XKrtBgxlJyXHkFmD",
@@ -5226,7 +5226,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1-3KF78o7F-wa0Do3fVJwLxLZmu3MepQT",
@@ -5235,7 +5235,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "14kPLa4DDc1zKTs3pBhOsAk8qzSeuu9sE",
@@ -5244,7 +5244,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 15"
+      "modified": "11/15/26"
     },
     {
       "id": "1CsKFCopyV_RKiLbU923R-ylnFS3U1j6E",
@@ -5253,7 +5253,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 23"
+      "modified": "10/23/26"
     },
     {
       "id": "1YN5NQ-utRk6Dhfa103ILw6pujJuS46x5",
@@ -5262,7 +5262,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Sep 23"
+      "modified": "9/23/26"
     },
     {
       "id": "1ufy-3Kn3CiHHdmNg8sU4zOhFzfnM_ulK",
@@ -5271,7 +5271,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Sep 23"
+      "modified": "9/23/26"
     },
     {
       "id": "1QH2llaEZPTsRziRSV7UvYO2zng_RZxbp",
@@ -5280,7 +5280,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1RcB0WGGlkIi89-QihV5ZRg4_XSKEBDOv",
@@ -5289,7 +5289,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1ISBgIpKLExqEqBQZPlYkarv9YGs1z0Dx",
@@ -5298,7 +5298,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1nWzyng_XQrkNVxPW11uIlzpxbWO-CBV_",
@@ -5307,7 +5307,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1CSoRyHUFKJCCKzX5N8v3g2sqjPO6_OgK",
@@ -5316,7 +5316,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 7"
+      "modified": "10/7/26"
     },
     {
       "id": "1tZZYnjbJC889KYHXG02XEN7Vuh2r9FaE",
@@ -5325,7 +5325,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 10"
+      "modified": "12/10/26"
     },
     {
       "id": "1RhcSWAn3buuNvxU5OdNGdKf2wLHigSxV",
@@ -5334,7 +5334,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1LiApzZZMnwQe6pERjpO5T8dZoRj-EKeA",
@@ -5343,7 +5343,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 10"
+      "modified": "12/10/26"
     },
     {
       "id": "1O8m9UdQBAPNRTJNy2-E634g8tcB_v8j2",
@@ -5352,7 +5352,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1ve3zu-KgZ28bh-stDdMGfPasAg_v58LA",
@@ -5361,7 +5361,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1e4Y1N6je43HtqO4eKcTBcRgmpTmzclL1",
@@ -5370,7 +5370,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1mgXGJmAzCKEc6eFxcwlVVagPkpRah5hM",
@@ -5379,7 +5379,7 @@
       "course": "zoology",
       "component": "posters",
       "format": "PDF",
-      "modified": "Nov 10"
+      "modified": "11/10/26"
     },
     {
       "id": "19ayOMAUOXxcfUOX-kXr1S3BpgGVX3QoW",
@@ -5388,7 +5388,7 @@
       "course": "zoology",
       "component": "posters",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1cMfIzWMHP1S1rRwOgdsiJ7MlTHTFMOxH",
@@ -5397,7 +5397,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1MdnZoT3tjF4X-Jpr2x8pbNTG-H3W2WQe",
@@ -5406,7 +5406,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "JPG",
-      "modified": "Nov 2"
+      "modified": "11/2/26"
     },
     {
       "id": "1UB5KRPp5P3x78-1cv5FAYSBOdZ9l-oeN",
@@ -5415,7 +5415,7 @@
       "course": "zoology",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1BLfPEM_uznfPOQGkaKIbwoWIYIrj3-rV",
@@ -5424,7 +5424,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1XAi1QvLV2ZWwjkFszZ4Ch7amn-T9Rk2l",
@@ -5433,7 +5433,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1OepfdMrwZDQki29AL_Zmit8tOSyxUTDS",
@@ -5442,7 +5442,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 13"
+      "modified": "10/13/26"
     },
     {
       "id": "1u5G3VM0a7h8hxrBbEx-k8I0mJXUsu0lh",
@@ -5451,7 +5451,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 13"
+      "modified": "10/13/26"
     },
     {
       "id": "1Ef2nrWrZ1tyNYRextUFY7wL_5FHo9JsA",
@@ -5460,7 +5460,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1kObkS4pf6U87X4UmMBImbzGSajwmo1WZ",
@@ -5469,7 +5469,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "12_6OKdjcc8RpfYhQx_uLCmUOnLVK0_Ch",
@@ -5478,7 +5478,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1xsnOo9GfXbPf_zrIeZBVnAKtYkFaOxmv",
@@ -5487,7 +5487,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "19tXMY4bK-YBAkrp5rmzToTMgVqZauu6T",
@@ -5496,7 +5496,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 11"
+      "modified": "11/11/26"
     },
     {
       "id": "1HhKnCLQtFSajuk9XTsU64turAvd7kSZu",
@@ -5505,7 +5505,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 11"
+      "modified": "11/11/26"
     },
     {
       "id": "1TVs7n9bg1R1GZCnYaRdhtfgAodWlackv",
@@ -5514,7 +5514,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1k4-ibwdfaMbw3_QriXHCnc_vmpfD7yzY",
@@ -5523,7 +5523,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PPTX",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1FSEez3Azjd6xn4yfTzPesqLKGIXn1iGX",
@@ -5532,7 +5532,7 @@
       "course": "zoology",
       "component": "practical",
       "format": "PDF",
-      "modified": "Oct 23"
+      "modified": "10/23/26"
     },
     {
       "id": "1iBnwNlQh_4A0e4qO7YAsHqqnmVqlpqQy",
@@ -5541,7 +5541,7 @@
       "course": "rural",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Dec 17"
+      "modified": "12/17/26"
     },
     {
       "id": "1-wtM_RrfPKMw5ODYx4XPPi9JEuEoYnN7",
@@ -5550,7 +5550,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1My87bg3-pOOqA1em_Y_NGXulQmB3ju0q",
@@ -5559,7 +5559,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1yWjpB411_zmmVvJpfAWt0mPbnHYGxgwK",
@@ -5568,7 +5568,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1WlsRaw6aL6YjfGWwH95_YNq8hYOrjTHg",
@@ -5577,7 +5577,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "19-kSVpDW0j9WGLxmGMl2q_uOuvmCGj24",
@@ -5586,7 +5586,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "10Z5FLXWL2HhSlKPjXFaFqNPJZ0Jea8dJ",
@@ -5595,7 +5595,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1xP66FuEBq53f0MusHhVSNM70W7aiYlMV",
@@ -5604,7 +5604,7 @@
       "course": "rural",
       "component": "lectures",
       "format": "PDF",
-      "modified": "Nov 8"
+      "modified": "11/8/26"
     },
     {
       "id": "1btxB6lZJ-xYVIMzwbBl3LXDcXdfNFfZk",
@@ -5613,7 +5613,7 @@
       "course": "rural",
       "component": "practical",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1k7B-20KvYss3HviXKONuC922tKBqgH-_",
@@ -5622,7 +5622,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1mNvhTVOYYVFGjE0953P5JnXRR6nRFA2z",
@@ -5631,7 +5631,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1Ts5ry9s4SiEsc633ktZ0jlvlvHA_KMub",
@@ -5640,7 +5640,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1MtUbF-rlS46P1P9Qr5R9ISZe6M5v-vrW",
@@ -5649,7 +5649,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     },
     {
       "id": "1-gd4GiLmjXuhirdAq0XwrWB0SpmZlMg6",
@@ -5658,7 +5658,7 @@
       "course": "rural",
       "component": "summaries",
       "format": "PDF",
-      "modified": "Nov 7"
+      "modified": "11/7/26"
     }
   ]
 }
