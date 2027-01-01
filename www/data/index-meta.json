@@ -6,13 +6,13 @@
     "homeeconomics": 22,
     "math": 1,
     "botany": 86,
-    "zoology": 89,
+    "zoology": 90,
     "rural": 16
   },
-  "generatedAt": "2027-01-01T14:14:05.302Z",
+  "generatedAt": "2027-01-01T23:02:14.140Z",
   "source": "folderview",
   "root": "13L-yNhaOb_vwfmk7b6fFRIl1GrdgBkZK",
-  "materialCount": 269,
+  "materialCount": 270,
   "perCourse": {
     "chemistry": {
       "lectures": 20,
@@ -35,7 +35,7 @@
       "practical": 44
     },
     "zoology": {
-      "lectures": 16,
+      "lectures": 17,
       "practical": 34
     },
     "rural": {
@@ -43,7 +43,12 @@
       "practical": 1
     }
   },
-  "added": [],
+  "added": [
+    {
+      "id": "1cnm0MZM3BfY1VPzoTtyEPeO68TVbQnqr",
+      "title": "الديدان الحلقية والرخويات_261119_222250_270101_123616.pdf"
+    }
+  ],
   "removed": [],
   "guessedComponents": [
     {

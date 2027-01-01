@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 24,
-  "publishedAt": "2027-01-01T14:14:05.371Z",
+  "version": 25,
+  "publishedAt": "2027-01-01T23:02:14.204Z",
   "sourceObservedAt": "2027-01-01",
   "courses": [
     {
@@ -4822,6 +4822,15 @@
       "component": "posters",
       "format": "PDF",
       "modified": "11/7/26"
+    },
+    {
+      "id": "1cnm0MZM3BfY1VPzoTtyEPeO68TVbQnqr",
+      "title": "الديدان الحلقية والرخويات_261119_222250_270101_123616.pdf",
+      "url": "https://drive.google.com/file/d/1cnm0MZM3BfY1VPzoTtyEPeO68TVbQnqr/view",
+      "course": "zoology",
+      "component": "lectures",
+      "format": "PDF",
+      "modified": "12:07 pm"
     },
     {
       "id": "1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5",
