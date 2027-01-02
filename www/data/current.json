@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 25,
-  "publishedAt": "2027-01-01T23:02:14.204Z",
+  "version": 26,
+  "publishedAt": "2027-01-02T12:51:20.522Z",
   "sourceObservedAt": "2027-01-02",
   "courses": [
     {
@@ -4830,7 +4830,7 @@
       "course": "zoology",
       "component": "lectures",
       "format": "PDF",
-      "modified": "12:07 pm"
+      "modified": "Jan 1"
     },
     {
       "id": "1zX3aKJfw_dbPk8BJKPu5OSarqT0Ut5j5",
